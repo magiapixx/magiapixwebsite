@@ -16,6 +16,7 @@ import NarrativeReveal from "./NarrativeReveal"
 import { asyncRevealProps } from "./asyncReveal"
 import { useTextAnimation } from "./TextAnimationContext"
 import { getHeroMotionProps } from "./textAnimations"
+import { CASE_STUDIES } from "./data/siteData"
 
 export default function Home({ slots = [] }: { slots?: string[] }) {
   const { heroPreset, replayVersion } = useTextAnimation()
@@ -221,7 +222,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                             <div className={styles["div-56"]}>
                               <img
                                 className={styles["img-9"]}
-                                src={slots[17] ?? "/src/assets/images/javaheat_white_logo_1796484680473.webp"}
+                                src={slots[17] ?? CASE_STUDIES.kikiski.galleryImages[2]}
                                 alt="JavaHeat case study cover"
                                 referrerPolicy="no-referrer"
                               />
