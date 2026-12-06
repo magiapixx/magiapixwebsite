@@ -4403,6 +4403,7 @@
   height: 100%;
   min-height: 0;
   object-fit: cover;
+  object-position: 74% center;
   overflow: clip;
   position: static;
   text-align: start;
@@ -7800,7 +7801,7 @@
 }
 
 .img-15-centered {
-  transform: scale(1.1) translateX(-4.5%);
+  transform: scale(1.1) translateX(-2%);
 }
 
 .image-2 {
@@ -8605,6 +8606,10 @@
   .cover-image-window-2,
   .cover-image-window-3 {
     aspect-ratio: 4 / 3;
+  }
+
+  .img-7 {
+    object-position: right center;
   }
 
   .project-details-3 {
