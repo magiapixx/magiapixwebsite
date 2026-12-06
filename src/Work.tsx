@@ -19,7 +19,7 @@ import Template2 from "./Template2"
 import { asyncRevealProps } from "./asyncReveal"
 import { useTextAnimation } from "./TextAnimationContext"
 import { getHeroMotionProps } from "./textAnimations"
-import { CASE_STUDIES } from "./data/siteData"
+import { CASE_STUDIES, COMING_SOON_PROJECT_IMAGES } from "./data/siteData"
 
 export default function Work({ slots = [] }: { slots?: string[] }) {
   const { heroPreset, replayVersion } = useTextAnimation()
@@ -92,7 +92,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                           <ArrowUpRight slots={[]} />
                         </div>
                         <div className={styles["services"]} {...asyncRevealProps(1, { baseMs: 70 })}>
-                          <p className={styles["p-14"]}>{slots[15] ?? "Packaging, Art Direction"}</p>
+                          <p className={styles["p-14"]}>{slots[15] ?? "Brand Identity"}</p>
                         </div>
                       </div>
                     </a>
@@ -117,7 +117,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                             <ArrowUpRight slots={[]} />
                           </div>
                           <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 140 })}>
-                            <p className={styles["p-15"]}>{slots[12] ?? "Packaging, Art Direction"}</p>
+                            <p className={styles["p-15"]}>{slots[12] ?? "Packaging"}</p>
                           </div>
                         </div>
                       </a>
@@ -141,7 +141,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                       </div>
                       <div className={styles["service-details"]} {...asyncRevealProps(1, { baseMs: 70 })}>
                         <div className={styles["services-3"]}>
-                          <p className={styles["p-16"]}>{slots[9] ?? "Identity, Packaging"}</p>
+                          <p className={styles["p-16"]}>{slots[9] ?? "Web Development"}</p>
                         </div>
                         <ArrowUpRight slots={[]} />
                       </div>
@@ -158,8 +158,8 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                               <div className={styles["div-56"]}>
                                 <img
                                   className={`${styles["img-9"]} ${styles["project-image-blurred"]}`}
-                                  src={slots[1] ?? "https://framerusercontent.com/images/7xyjTn8YysfhPejOiQ6Sf11E0o.webp?scale-down-to=1024&width=1600&height=1280"}
-                                  alt="Lukaku case study cover"
+                                  src={slots[1] ?? COMING_SOON_PROJECT_IMAGES.productMockup}
+                                  alt="Product packaging mockup"
                                   referrerPolicy="no-referrer"
                                 />
                               </div>
@@ -179,7 +179,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                           <div className={styles["div-52"]}>
                             <div className={styles["div-53"]}>
                               <div className={styles["div-54"]}>
-                                <img className={`${styles["img-10"]} ${styles["project-image-blurred"]}`} src={slots[4] ?? "https://framerusercontent.com/images/OMznM0uU7q4JaOGfTmA5N2ZCI.png?scale-down-to=512&width=2000&height=1500"} alt="Makanaki case study cover" />
+                                <img className={`${styles["img-10"]} ${styles["project-image-blurred"]}`} src={slots[4] ?? COMING_SOON_PROJECT_IMAGES.mobileMockup} alt="Mobile app mockup on a smartphone" />
                               </div>
                             </div>
                           </div>

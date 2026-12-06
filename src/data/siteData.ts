@@ -53,6 +53,13 @@ export const HOME_PAGE_IMAGES = {
   ctaAlt: 'Red mountain ridges at dusk',
 } as const;
 
+export const COMING_SOON_PROJECT_IMAGES = {
+  productMockup:
+    'https://images.unsplash.com/photo-1778665654058-dcd700142738?fm=jpg&q=85&w=1400&auto=format&fit=crop&ixlib=rb-4.1.0',
+  mobileMockup:
+    'https://images.unsplash.com/photo-1783194588870-c00c3b134780?auto=format&fit=crop&w=1400&q=85',
+} as const;
+
 export const SERVICES: ServiceItem[] = [
   {
     id: 'brand-identity',
