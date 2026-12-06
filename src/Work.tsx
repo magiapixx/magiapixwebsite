@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from "motion/react"
+import type { CSSProperties } from "react"
 import styles from "./styles.module.css"
 import RevealWatcher from "./RevealWatcher"
 import { SvgGraphic } from "./RichText"
@@ -72,10 +73,14 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                 </motion.div>
               </div>
               <div className={styles["projects"]}>
-                <div className={styles["projects-one-and-two"]}>
+                <div className={styles["projects-one-and-two"]} data-reveal-group="">
                   <div className={styles["case-study-one"]}>
                     <a className={`${styles["project-card"]} kudi-project-card`} href="./work/veloura">
-                      <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
+                      <div
+                        className={`${styles["cover-image-window"]} ${styles["rv-2"]}`}
+                        data-reveal=""
+                        style={{ "--async-delay": "0ms" } as CSSProperties}
+                      >
                         <div className={styles["div-52"]}>
                           <div className={styles["div-53"]}>
                             <div className={styles["div-54"]}>
@@ -100,7 +105,11 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-two"]}>
                       <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/kikiski">
-                        <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
+                        <div
+                          className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`}
+                          data-reveal=""
+                          style={{ "--async-delay": "85ms" } as CSSProperties}
+                        >
                           <div className={styles["div-52"]}>
                             <div className={styles["div-55"]}>
                               <div className={styles["div-56"]}>
@@ -110,13 +119,13 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                           </div>
                         </div>
                         <div className={styles["project-details-2"]}>
-                          <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 140 })}>
+                          <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 155 })}>
                             <div className={styles["project-title-2"]}>
                               <h2 className={styles["h3-2"]}>{slots[11] ?? "JavaHeat"}</h2>
                             </div>
                             <ArrowUpRight slots={[]} />
                           </div>
-                          <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 140 })}>
+                          <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 155 })}>
                             <p className={styles["p-15"]}>{slots[12] ?? "Packaging"}</p>
                           </div>
                         </div>
@@ -124,7 +133,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                     </div>
                   </div>
                 </div>
-                <div className={styles["case-study-three"]}>
+                <div className={styles["case-study-three"]} data-reveal-group="">
                   <a className={`${styles["project-card-3"]} kudi-project-card`} href="./work/zanku">
                     <div className={`${styles["cover-image-window-3"]} ${styles["rv-2"]}`} data-reveal>
                       <div className={styles["div-52"]}>
@@ -148,11 +157,15 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                     </div>
                   </a>
                 </div>
-                <div className={styles["projects-one-and-two"]}>
+                <div className={styles["projects-one-and-two"]} data-reveal-group="">
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-two"]}>
                       <div className={`${styles["project-card-2"]} ${styles["project-card-disabled"]}`}>
-                        <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
+                        <div
+                          className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`}
+                          data-reveal=""
+                          style={{ "--async-delay": "0ms" } as CSSProperties}
+                        >
                           <div className={styles["div-52"]}>
                             <div className={styles["div-55"]}>
                               <div className={styles["div-56"]}>
@@ -175,7 +188,11 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-one"]}>
                       <div className={`${styles["project-card"]} ${styles["project-card-disabled"]}`}>
-                        <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
+                        <div
+                          className={`${styles["cover-image-window"]} ${styles["rv-2"]}`}
+                          data-reveal=""
+                          style={{ "--async-delay": "85ms" } as CSSProperties}
+                        >
                           <div className={styles["div-52"]}>
                             <div className={styles["div-53"]}>
                               <div className={styles["div-54"]}>
@@ -184,7 +201,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                             </div>
                           </div>
                         </div>
-                        <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 140 })}>
+                        <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 155 })}>
                           <h2 className={styles["project-coming-soon"]}>Coming soon</h2>
                         </div>
                       </div>

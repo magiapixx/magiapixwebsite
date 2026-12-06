@@ -113,7 +113,7 @@ export default function Contact() {
         </motion.div>
 
         {/* E-mail & Social Section */}
-        <section className="kudi-contact-grid">
+        <section className="kudi-contact-grid" data-reveal-group="">
           <div
             className="kudi-line-top"
             {...lineRevealProps(0, { baseMs: 60, color: 'rgba(0, 0, 0, 0.15)' })}

@@ -30,7 +30,7 @@ export default function EndSection({ slots = [] }: { slots?: string[] }) {
           />
         </div>
       </motion.div>
-      <div className={styles['div-13']}>
+      <div className={styles['div-13']} data-reveal-group="">
         <div className={styles['let-s-make-something-amazing-together']}>
           <h1 className={styles['h1-2']}>
             {(() => {

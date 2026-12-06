@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import { SERVICES } from './data/siteData';
 import { asyncRevealProps } from './asyncReveal';
 import { useTextAnimation } from './TextAnimationContext';
@@ -64,7 +64,11 @@ export default function ServicesShowcase({
         })}
       </ul>
 
-      <div className={styles['div-60']}>
+      <div
+        className={`${styles['div-60']} ${styles['rv-2']}`}
+        data-reveal=""
+        style={{ '--async-delay': '140ms' } as CSSProperties}
+      >
         <AnimatePresence mode="wait">
           <motion.div
             key={activeService.id}

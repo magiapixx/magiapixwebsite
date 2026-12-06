@@ -10,7 +10,7 @@ export default function Footer({ slots = [] }: { slots?: string[] }) {
 
   return (
       <footer className={styles["desktop-3"]}>
-        <div className={styles["wrapper"]}>
+        <div className={styles["wrapper"]} data-reveal-group="">
           <div className={styles["info"]}>
             <div className={styles["div-17"]}>
               <div className={styles["menu"]}>

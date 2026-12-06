@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useInView, useReducedMotion } from 'motion/react';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { TESTIMONIALS } from './data/siteData';
 import {
   getAutoplayDelayMs,
@@ -80,14 +80,12 @@ export default function TestimonialSection({
   const textDuration = prefersReducedMotion ? 0.15 : interactivePreset.durationSec;
 
   return (
-    <motion.div
+    <div
       ref={sectionRef}
       className={styles['desktop-1']}
+      data-reveal-group=""
       data-testimonial-index={index}
       data-testimonial-inview={isInView ? 'true' : 'false'}
-      initial={prefersReducedMotion ? false : { opacity: 0, y: 20 }}
-      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-      transition={{ duration: prefersReducedMotion ? 0.15 : 0.45, delay: 0, ease: EASE }}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onFocus={() => setIsPaused(true)}
@@ -97,7 +95,11 @@ export default function TestimonialSection({
         }
       }}
     >
-      <div className={styles['div-6']}>
+      <div
+        className={`${styles['div-6']} ${styles['rv-2']}`}
+        data-reveal=""
+        style={{ '--async-delay': '0ms' } as CSSProperties}
+      >
         <div className={styles['variant-1']}>
           <div className={styles['div-7']} style={{ overflow: 'hidden' }}>
             <AnimatePresence mode="wait" initial={false}>
@@ -235,6 +237,6 @@ export default function TestimonialSection({
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

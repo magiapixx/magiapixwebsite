@@ -1,5 +1,5 @@
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react"
-import { useRef } from "react"
+import { useRef, type CSSProperties } from "react"
 import styles from "./styles.module.css"
 import RevealWatcher from "./RevealWatcher"
 import { SvgGraphic } from "./RichText"
@@ -90,9 +90,13 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                 <div className={styles["big-text"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-2"]}>{slots[2] ?? "Magiapix is a creative studio driven by curiosity, creativity, and purposeful design. Our work blends visual expression and function to create experiences that feel distinctive, intuitive, beautiful, and intentional."}</h2>
                 </div>
-                <div className={styles["bottom"]}>
+                <div className={styles["bottom"]} data-reveal-group="">
                   <div className={styles["div-42"]}>
-                    <div className={styles["div-48"]}>
+                    <div
+                      className={`${styles["div-48"]} ${styles["rv-2"]}`}
+                      data-reveal=""
+                      style={{ "--async-delay": "0ms" } as CSSProperties}
+                    >
                       <div className={styles["div-49"]}>
                         <img className={styles["img-5"]} src={slots[3] ?? HOME_PAGE_IMAGES.about} alt="" />
                       </div>
@@ -128,7 +132,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div className={styles["case-studies-index"]}>
-              <div className={styles["works-header"]} data-line-reveal="">
+              <div className={styles["works-header"]} data-reveal-group="" data-line-reveal="">
                 <div className={styles["section-label"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-3"]}>{slots[6] ?? "WORKS"}</h2>
                 </div>
@@ -137,10 +141,14 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                 </div>
               </div>
               <div className={styles["projects"]}>
-                <div className={styles["projects-one-and-two"]}>
+                <div className={styles["projects-one-and-two"]} data-reveal-group="">
                   <div className={styles["case-study-one"]}>
                     <a className={`${styles["project-card"]} kudi-project-card`} href="./work/veloura">
-                      <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
+                      <div
+                        className={`${styles["cover-image-window"]} ${styles["rv-2"]}`}
+                        data-reveal=""
+                        style={{ "--async-delay": "0ms" } as CSSProperties}
+                      >
                         <div className={styles["div-52"]}>
                           <div className={styles["div-53"]}>
                             <div className={styles["div-54"]}>
@@ -165,7 +173,11 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-two"]}>
                       <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/kikiski">
-                        <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
+                        <div
+                          className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`}
+                          data-reveal=""
+                          style={{ "--async-delay": "85ms" } as CSSProperties}
+                        >
                           <div className={styles["div-52"]}>
                             <div className={styles["div-55"]}>
                               <div className={styles["div-56"]}>
@@ -175,13 +187,13 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                           </div>
                         </div>
                         <div className={styles["project-details-2"]}>
-                          <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 140 })}>
+                          <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 155 })}>
                             <div className={styles["project-title-2"]}>
                               <h3 className={styles["h3-2"]}>{slots[18] ?? "JavaHeat"}</h3>
                             </div>
                             <ArrowUpRight slots={[]} />
                           </div>
-                          <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 140 })}>
+                          <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 155 })}>
                             <p className={styles["p-15"]}>{slots[19] ?? "Packaging"}</p>
                           </div>
                         </div>
@@ -189,7 +201,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                     </div>
                   </div>
                 </div>
-                <div className={styles["case-study-three"]}>
+                <div className={styles["case-study-three"]} data-reveal-group="">
                   <a className={`${styles["project-card-3"]} kudi-project-card`} href="./work/zanku">
                     <div className={`${styles["cover-image-window-3"]} ${styles["rv-2"]}`} data-reveal>
                       <div className={styles["div-52"]}>
@@ -213,10 +225,14 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                     </div>
                   </a>
                 </div>
-                <div className={styles["projects-one-and-two"]}>
+                <div className={styles["projects-one-and-two"]} data-reveal-group="">
                   <div className={styles["case-study-two"]}>
                     <div className={`${styles["project-card-2"]} ${styles["project-card-disabled"]}`}>
-                      <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
+                      <div
+                        className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`}
+                        data-reveal=""
+                        style={{ "--async-delay": "0ms" } as CSSProperties}
+                      >
                         <div className={styles["div-52"]}>
                           <div className={styles["div-55"]}>
                             <div className={styles["div-56"]}>
@@ -238,7 +254,11 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-one"]}>
                       <div className={`${styles["project-card"]} ${styles["project-card-disabled"]}`}>
-                        <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
+                        <div
+                          className={`${styles["cover-image-window"]} ${styles["rv-2"]}`}
+                          data-reveal=""
+                          style={{ "--async-delay": "85ms" } as CSSProperties}
+                        >
                           <div className={styles["div-52"]}>
                             <div className={styles["div-53"]}>
                               <div className={styles["div-54"]}>
@@ -247,7 +267,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                             </div>
                           </div>
                         </div>
-                        <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 140 })}>
+                        <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 155 })}>
                           <h3 className={styles["project-coming-soon"]}>Coming soon</h3>
                         </div>
                       </div>
@@ -264,7 +284,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div id="serviceS" className={styles["services-4"]}>
-              <div className={styles["works-header"]} data-line-reveal="">
+              <div className={styles["works-header"]} data-reveal-group="" data-line-reveal="">
                 <div className={styles["section-label-3"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-4"]}>{slots[23] ?? "SERVICES"}</h2>
                 </div>
@@ -272,7 +292,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                   <p className={styles["p-17"]}>{slots[24] ?? "©2026"}</p>
                 </div>
               </div>
-              <div className={styles["services-5"]}>
+              <div className={styles["services-5"]} data-reveal-group="">
                 <div className={styles["section-label-4"]} {...asyncRevealProps(1, { stepMs: 90 })}>
                   <p className={styles["p-18"]}>{slots[25] ?? "(WHAT WE DO)"}</p>
                 </div>
@@ -286,7 +306,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div className={styles["testimonials"]}>
-              <div className={styles["works-header"]} data-line-reveal="">
+              <div className={styles["works-header"]} data-reveal-group="" data-line-reveal="">
                 <div className={styles["section-label-5"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-5"]}>{slots[36] ?? "TESTIMONIALS"}</h2>
                 </div>

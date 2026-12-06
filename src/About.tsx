@@ -1,5 +1,5 @@
 import { animate, motion, useInView, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ABOUT_DATA } from './data/siteData';
 import EndSection from './EndSection';
 import Footer from './Footer';
@@ -15,7 +15,7 @@ import styles from './styles.module.css';
 
 function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true, margin: '-80px' });
+  const isInView = useInView(ref, { once: true, margin: '0px 0px -6% 0px' });
   const prefersReducedMotion = useReducedMotion();
   const [display, setDisplay] = useState(0);
 
@@ -26,7 +26,7 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
       return;
     }
     const controls = animate(0, value, {
-      duration: 1.5,
+      duration: 1.15,
       ease: [0.44, 0, 0.15, 1],
       onUpdate: (latest) => setDisplay(Math.round(latest)),
     });
@@ -160,7 +160,7 @@ export default function About() {
 
         {/* Industries */}
         <section className="kudi-about-block">
-          <div className={styles['works-header']} data-line-reveal="">
+          <div className={styles['works-header']} data-reveal-group="" data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>INDUSTRIES</h2>
             </div>
@@ -168,7 +168,7 @@ export default function About() {
               <p className={styles['p-13']}>©2026</p>
             </div>
           </div>
-          <div className="kudi-about-industries">
+          <div className="kudi-about-industries" data-reveal-group="">
             {ABOUT_DATA.industries.map((industry, idx) => {
               const itemReveal = asyncRevealProps(idx, { stepMs: 55, baseMs: 50, maxMs: 440 });
               const lineReveal = lineRevealProps(idx, { stepMs: 55, baseMs: 90, maxMs: 480, color: 'rgba(0, 0, 0, 0.12)' });
@@ -197,7 +197,7 @@ export default function About() {
         </section>
 
         {/* Quote & Portrait */}
-        <section className="kudi-about-quote-grid">
+        <section className="kudi-about-quote-grid" data-reveal-group="">
           <blockquote style={{ margin: 0 }}>
             <NarrativeReveal
               text={ABOUT_DATA.quote}
@@ -212,12 +212,15 @@ export default function About() {
             />
           </blockquote>
           <div
+            className={styles['rv-2']}
+            data-reveal=""
             style={{
+              '--async-delay': '90ms',
               width: '100%',
               aspectRatio: '4 / 5',
               overflow: 'hidden',
               backgroundColor: '#f4f4f4',
-            }}
+            } as CSSProperties}
           >
             <img
               src={ABOUT_DATA.portraitImage}
@@ -234,7 +237,7 @@ export default function About() {
 
         {/* Clients */}
         <section className="kudi-about-clients-block">
-          <div className={styles['works-header']} data-line-reveal="">
+          <div className={styles['works-header']} data-reveal-group="" data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>CLIENTS</h2>
             </div>
@@ -242,7 +245,7 @@ export default function About() {
               <p className={styles['p-13']}>©2026</p>
             </div>
           </div>
-          <div className="kudi-about-grid-3">
+          <div className="kudi-about-grid-3" data-reveal-group="">
             {ABOUT_DATA.clients.map((client, idx) => {
               const clientReveal = asyncRevealProps(idx, { stepMs: 70, baseMs: 50 });
               const lineReveal = lineRevealProps(idx, { stepMs: 70, baseMs: 90, color: 'rgba(0, 0, 0, 0.12)' });
@@ -272,7 +275,7 @@ export default function About() {
 
         {/* Services Showcase (Matches Home Black Section) */}
         <div className={styles['services-4']}>
-          <div className={styles['works-header']} data-line-reveal="">
+          <div className={styles['works-header']} data-reveal-group="" data-line-reveal="">
             <div className={styles['section-label-3']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-4']}>SERVICES</h2>
             </div>
@@ -280,7 +283,7 @@ export default function About() {
               <p className={styles['p-17']}>©2026</p>
             </div>
           </div>
-          <div className={styles['services-5']}>
+          <div className={styles['services-5']} data-reveal-group="">
             <div className={styles['section-label-4']} {...asyncRevealProps(1, { stepMs: 90 })}>
               <p className={styles['p-18']}>(WHAT WE DO)</p>
             </div>
@@ -296,7 +299,7 @@ export default function About() {
 
         {/* Animated Stats */}
         <section className="kudi-about-stats">
-          <div className="kudi-about-stats-grid">
+          <div className="kudi-about-stats-grid" data-reveal-group="">
             {ABOUT_DATA.stats.map((stat, idx) => {
               const statReveal = asyncRevealProps(idx, { stepMs: 110 });
               const lineReveal = lineRevealProps(idx, { stepMs: 110, baseMs: 40, color: 'rgba(0, 0, 0, 0.15)' });
@@ -356,7 +359,7 @@ export default function About() {
 
         {/* Process Section (#procesS) */}
         <section id="procesS" className="kudi-about-process">
-          <div className={styles['works-header']} data-line-reveal="">
+          <div className={styles['works-header']} data-reveal-group="" data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>PROCESS</h2>
             </div>
@@ -365,7 +368,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="kudi-about-process-grid">
+          <div className="kudi-about-process-grid" data-reveal-group="">
             {ABOUT_DATA.process.map((step, idx) => {
               const titleReveal = asyncRevealProps(idx, { stepMs: 90, baseMs: 60 });
               const descReveal = asyncRevealProps(idx, { stepMs: 90, baseMs: 150 });
@@ -381,13 +384,14 @@ export default function About() {
                 >
                   <div
                     className={styles['rv-2']}
-                    data-reveal
+                    data-reveal=""
                     style={{
+                      '--async-delay': `${idx * 90}ms`,
                       width: '100%',
                       aspectRatio: '3 / 4',
                       overflow: 'hidden',
                       backgroundColor: '#f3f3f3',
-                    }}
+                    } as CSSProperties}
                   >
                     <img
                       src={step.image}

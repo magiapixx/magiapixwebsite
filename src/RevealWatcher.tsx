@@ -1,21 +1,45 @@
 import { useEffect, useRef } from "react"
 import { useTextAnimation } from "./TextAnimationContext"
 
+const REVEAL_SELECTOR =
+  "[data-reveal], [data-async-reveal], [data-narrative-reveal], [data-line-reveal]"
+
+function markElementIn(el: Element) {
+  if (
+    el.hasAttribute("data-reveal") ||
+    el.hasAttribute("data-async-reveal") ||
+    el.hasAttribute("data-narrative-reveal") ||
+    el.hasAttribute("data-line-reveal")
+  ) {
+    el.setAttribute("data-in", "")
+  }
+  if (el.hasAttribute("data-reveal-group")) {
+    const children = el.querySelectorAll(REVEAL_SELECTOR)
+    for (const child of children) {
+      child.setAttribute("data-in", "")
+    }
+  }
+}
+
 export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
   const { replayVersion } = useTextAnimation()
   const prevReplayRef = useRef(replayVersion)
 
   useEffect(() => {
-    const els = Array.from(
-      document.querySelectorAll("[data-reveal], [data-async-reveal], [data-narrative-reveal], [data-line-reveal]"),
-    )
-    if (els.length === 0) return
+    const allRevealEls = Array.from(document.querySelectorAll(REVEAL_SELECTOR))
+    const groupEls = Array.from(document.querySelectorAll("[data-reveal-group]"))
+    const standaloneEls = allRevealEls.filter((el) => {
+      const parentGroup = el.closest("[data-reveal-group]")
+      return !parentGroup || parentGroup === el
+    })
+    const targets = Array.from(new Set([...groupEls, ...standaloneEls]))
+    if (targets.length === 0) return
 
     const isReplay = prevReplayRef.current !== replayVersion
     prevReplayRef.current = replayVersion
 
     if (isReplay) {
-      for (const el of els) {
+      for (const el of allRevealEls) {
         if (
           el.hasAttribute("data-async-reveal") ||
           el.hasAttribute("data-narrative-reveal") ||
@@ -24,21 +48,27 @@ export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
           el.removeAttribute("data-in")
         }
       }
+      for (const group of groupEls) {
+        group.removeAttribute("data-in")
+      }
     }
 
     if (!("IntersectionObserver" in window)) {
-      els.forEach((el) => el.setAttribute("data-in", ""))
+      targets.forEach((el) => markElementIn(el))
       return
     }
 
+    const revealed = new WeakSet<Element>()
+
     const revealInView = () => {
       const vh = window.innerHeight || 900
-      for (const el of els) {
-        if (el.hasAttribute("data-in")) continue
+      for (const el of targets) {
+        if (revealed.has(el)) continue
         const rect = el.getBoundingClientRect()
         if (rect.width === 0 && rect.height === 0) continue
-        if (rect.top < vh * 0.98) {
-          el.setAttribute("data-in", "")
+        if (rect.top < vh * 0.94 && rect.bottom > 0) {
+          revealed.add(el)
+          markElementIn(el)
           seen.unobserve(el)
         }
       }
@@ -48,11 +78,15 @@ export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
       (entries) => {
         for (const entry of entries) {
           if (!entry.isIntersecting) continue
-          entry.target.setAttribute("data-in", "")
-          seen.unobserve(entry.target)
+          const target = entry.target
+          if (!revealed.has(target)) {
+            revealed.add(target)
+            markElementIn(target)
+          }
+          seen.unobserve(target)
         }
       },
-      { rootMargin: "0px 0px -2% 0px", threshold: 0.01 },
+      { rootMargin: "0px 0px -6% 0px", threshold: 0.01 },
     )
 
     let raf1 = 0
@@ -61,12 +95,12 @@ export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
     if (isReplay) {
       raf1 = window.requestAnimationFrame(() => {
         raf2 = window.requestAnimationFrame(() => {
-          els.forEach((el) => seen.observe(el))
+          targets.forEach((el) => seen.observe(el))
           revealInView()
         })
       })
     } else {
-      els.forEach((el) => seen.observe(el))
+      targets.forEach((el) => seen.observe(el))
       raf1 = window.requestAnimationFrame(revealInView)
     }
 

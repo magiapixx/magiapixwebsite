@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from 'motion/react';
+import type { CSSProperties } from 'react';
 import { CASE_STUDIES } from './data/siteData';
 import type { WorkSlug } from './routes';
 import styles from './styles.module.css';
@@ -85,7 +86,7 @@ export default function WorkCaseStudy({ slug }: { slug: WorkSlug }) {
                 </motion.div>
               </div>
 
-              <div className={styles['project-narrative']}>
+              <div className={styles['project-narrative']} data-reveal-group="">
                 <div className={styles['section-label-7']}>
                   <p className={styles['p-22']} {...asyncRevealProps(0)}>Project</p>
                   <p className={styles['p-22']} {...asyncRevealProps(1)}>Overview</p>
@@ -212,7 +213,7 @@ export default function WorkCaseStudy({ slug }: { slug: WorkSlug }) {
               </div>
 
               <div className={styles['next-project']}>
-                <div className={styles['next-2']}>
+                <div className={styles['next-2']} data-reveal-group="">
                   <div className={styles['next-project-header']}>
                     <div className={styles['next-project-label']} {...asyncRevealProps(0)}>
                       <p className={styles['p-24']}>Next Project</p>
@@ -225,7 +226,11 @@ export default function WorkCaseStudy({ slug }: { slug: WorkSlug }) {
                         href={`./${study.nextSlug}`}
                       >
                         <div className={styles['div-52']}>
-                          <div className={`${styles['next-project-thumbnail']} ${styles['rv-2']}`} data-reveal>
+                          <div
+                            className={`${styles['next-project-thumbnail']} ${styles['rv-2']}`}
+                            data-reveal=""
+                            style={{ '--async-delay': '45ms' } as CSSProperties}
+                          >
                             <div className={styles['div-83']}>
                               <img className={styles['img-17']} src={study.nextImage} alt={study.nextTitle} />
                             </div>

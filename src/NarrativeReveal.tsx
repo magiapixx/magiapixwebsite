@@ -52,6 +52,7 @@ export default function NarrativeReveal({
       <div
         key={`word-${narrativePreset.id}-${replayVersion}`}
         className={rootClassName}
+        data-reveal-group=""
         style={{ position: 'relative', ...style }}
       >
         <span style={SR_ONLY_STYLE}>{text}</span>
@@ -87,6 +88,7 @@ export default function NarrativeReveal({
     <div
       key={`char-${narrativePreset.id}-${replayVersion}`}
       className={rootClassName}
+      data-reveal-group=""
       style={{ position: 'relative', ...style }}
     >
       <span style={SR_ONLY_STYLE}>{text}</span>
