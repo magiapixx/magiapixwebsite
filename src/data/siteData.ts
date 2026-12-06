@@ -26,6 +26,7 @@ export interface CaseStudyData {
   galleryLayout?: 'single-16-9';
   galleryTopAlignedIndices?: number[];
   galleryContainIndices?: number[];
+  galleryCenterIndices?: number[];
   nextSlug: WorkSlug;
   nextTitle: string;
   nextImage: string;
@@ -169,14 +170,14 @@ export const CASE_STUDIES: Record<WorkSlug, CaseStudyData> = {
     ],
     nextSlug: 'kikiski',
     nextTitle: 'JavaHeat',
-    nextImage: '/src/assets/images/javaheat_hero_right_side_1796486274952.webp',
+    nextImage: '/assets/aistudio/javaheat-banner-cover.webp',
   },
   kikiski: {
     slug: 'kikiski',
     title: 'JavaHeat',
     services: 'Packaging, Art Direction',
     year: '2025',
-    heroImage: '/src/assets/images/javaheat_hero_right_side_1796486274952.webp',
+    heroImage: '/assets/aistudio/javaheat-banner-cover.webp',
     problem:
       'A premium white charcoal brand needed packaging and visual identity that communicates pure craft and high-end culinary standards.',
     solution:
@@ -188,6 +189,7 @@ export const CASE_STUDIES: Record<WorkSlug, CaseStudyData> = {
       '/assets/aistudio/Gemini_Generated_Image_7hxd427hxd427hxd_0d214cc9.webp',
     ],
     galleryLayout: 'single-16-9',
+    galleryCenterIndices: [0],
     nextSlug: 'veloura',
     nextTitle: 'Veloura',
     nextImage: '/assets/aistudio/veloura-red-lip-collection.webp',

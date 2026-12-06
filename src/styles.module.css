@@ -7782,6 +7782,10 @@
   object-fit: contain;
 }
 
+.img-15-centered {
+  transform: scale(1.1) translateX(-4.5%);
+}
+
 .image-2 {
   align-items: center;
   background-color: rgba(0, 0, 0, 0);

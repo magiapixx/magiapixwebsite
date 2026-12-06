@@ -74,12 +74,12 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
               <div className={styles["projects"]}>
                 <div className={styles["projects-one-and-two"]}>
                   <div className={styles["case-study-one"]}>
-                    <a className={`${styles["project-card"]} kudi-project-card`} href="./work/lukaku">
+                    <a className={`${styles["project-card"]} kudi-project-card`} href="./work/veloura">
                       <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
                         <div className={styles["div-52"]}>
                           <div className={styles["div-53"]}>
                             <div className={styles["div-54"]}>
-                              <img className={styles["img-6"]} src={slots[1] ?? "https://framerusercontent.com/images/7xyjTn8YysfhPejOiQ6Sf11E0o.webp?scale-down-to=1024&width=1600&height=1280"} alt="Lukaku case study cover" />
+                              <img className={styles["img-6"]} src={slots[13] ?? "/assets/aistudio/veloura-red-lip-collection.webp"} alt="Veloura case study cover" />
                             </div>
                           </div>
                         </div>
@@ -87,24 +87,24 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                       <div className={styles["project-details"]}>
                         <div className={styles["project-title-row"]} {...asyncRevealProps(0, { baseMs: 70 })}>
                           <div className={styles["project-title"]}>
-                            <h2 className={styles["h3"]}>{slots[2] ?? "Lukaku"}</h2>
+                            <h2 className={styles["h3"]}>{slots[14] ?? "Veloura"}</h2>
                           </div>
                           <ArrowUpRight slots={[]} />
                         </div>
                         <div className={styles["services"]} {...asyncRevealProps(1, { baseMs: 70 })}>
-                          <p className={styles["p-14"]}>{slots[3] ?? "Brand Strategy, Art Direction"}</p>
+                          <p className={styles["p-14"]}>{slots[15] ?? "Packaging, Art Direction"}</p>
                         </div>
                       </div>
                     </a>
                   </div>
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-two"]}>
-                      <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/makanaki">
+                      <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/kikiski">
                         <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
                           <div className={styles["div-52"]}>
                             <div className={styles["div-55"]}>
                               <div className={styles["div-56"]}>
-                                <img className={styles["img-7"]} src={slots[4] ?? "https://framerusercontent.com/images/OMznM0uU7q4JaOGfTmA5N2ZCI.png?scale-down-to=512&width=2000&height=1500"} alt="Makanaki case study cover" />
+                                <img className={styles["img-7"]} src={slots[10] ?? CASE_STUDIES.kikiski.heroImage} alt="JavaHeat case study cover" />
                               </div>
                             </div>
                           </div>
@@ -112,12 +112,12 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                         <div className={styles["project-details-2"]}>
                           <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 140 })}>
                             <div className={styles["project-title-2"]}>
-                              <h2 className={styles["h3-2"]}>{slots[5] ?? "Makanaki"}</h2>
+                              <h2 className={styles["h3-2"]}>{slots[11] ?? "JavaHeat"}</h2>
                             </div>
                             <ArrowUpRight slots={[]} />
                           </div>
                           <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 140 })}>
-                            <p className={styles["p-15"]}>{slots[6] ?? "Digital Product, Design"}</p>
+                            <p className={styles["p-15"]}>{slots[12] ?? "Packaging, Art Direction"}</p>
                           </div>
                         </div>
                       </a>
@@ -151,15 +151,15 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                 <div className={styles["projects-one-and-two"]}>
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-two"]}>
-                      <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/kikiski">
+                      <a className={`${styles["project-card-2"]} kudi-project-card`} href="./work/lukaku">
                         <div className={`${styles["cover-image-window-2"]} ${styles["rv-2"]}`} data-reveal>
                           <div className={styles["div-52"]}>
                             <div className={styles["div-55"]}>
                               <div className={styles["div-56"]}>
                                 <img
                                   className={styles["img-9"]}
-                                  src={slots[10] ?? CASE_STUDIES.kikiski.galleryImages[2]}
-                                  alt="JavaHeat case study cover"
+                                  src={slots[1] ?? "https://framerusercontent.com/images/7xyjTn8YysfhPejOiQ6Sf11E0o.webp?scale-down-to=1024&width=1600&height=1280"}
+                                  alt="Lukaku case study cover"
                                   referrerPolicy="no-referrer"
                                 />
                               </div>
@@ -169,12 +169,12 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                         <div className={styles["project-details-2"]}>
                           <div className={styles["project-title-row-2"]} {...asyncRevealProps(0, { baseMs: 70 })}>
                             <div className={styles["project-title-4"]}>
-                              <h2 className={styles["h3-4"]}>{slots[11] ?? "JavaHeat"}</h2>
+                              <h2 className={styles["h3-4"]}>{slots[2] ?? "Lukaku"}</h2>
                             </div>
                             <ArrowUpRight slots={[]} />
                           </div>
                           <div className={styles["services-2"]} {...asyncRevealProps(1, { baseMs: 70 })}>
-                            <p className={styles["p-15"]}>{slots[12] ?? "Packaging, Art Direction"}</p>
+                            <p className={styles["p-15"]}>{slots[3] ?? "Brand Strategy, Art Direction"}</p>
                           </div>
                         </div>
                       </a>
@@ -182,12 +182,12 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                   </div>
                   <div className={styles["div-42"]}>
                     <div className={styles["case-study-one"]}>
-                      <a className={`${styles["project-card"]} kudi-project-card`} href="./work/veloura">
+                      <a className={`${styles["project-card"]} kudi-project-card`} href="./work/makanaki">
                         <div className={`${styles["cover-image-window"]} ${styles["rv-2"]}`} data-reveal>
                           <div className={styles["div-52"]}>
                             <div className={styles["div-53"]}>
                               <div className={styles["div-54"]}>
-                                <img className={styles["img-10"]} src={slots[13] ?? "/assets/aistudio/veloura-red-lip-collection.webp"} alt="Veloura case study cover" />
+                                <img className={styles["img-10"]} src={slots[4] ?? "https://framerusercontent.com/images/OMznM0uU7q4JaOGfTmA5N2ZCI.png?scale-down-to=512&width=2000&height=1500"} alt="Makanaki case study cover" />
                               </div>
                             </div>
                           </div>
@@ -195,12 +195,12 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                         <div className={styles["project-details"]}>
                           <div className={styles["project-title-row"]} {...asyncRevealProps(0, { baseMs: 140 })}>
                             <div className={styles["project-title"]}>
-                              <h2 className={styles["h3-5"]}>{slots[14] ?? "Veloura"}</h2>
+                              <h2 className={styles["h3-5"]}>{slots[5] ?? "Makanaki"}</h2>
                             </div>
                             <ArrowUpRight slots={[]} />
                           </div>
                           <div className={styles["services"]} {...asyncRevealProps(1, { baseMs: 140 })}>
-                            <p className={styles["p-14"]}>{slots[15] ?? "Packaging, Art Direction"}</p>
+                            <p className={styles["p-14"]}>{slots[6] ?? "Digital Product, Design"}</p>
                           </div>
                         </div>
                       </a>

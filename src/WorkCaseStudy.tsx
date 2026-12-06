@@ -121,7 +121,7 @@ export default function WorkCaseStudy({ slug }: { slug: WorkSlug }) {
                       >
                         <div className={styles['div-80']}>
                           <img
-                            className={`${styles['img-15']} ${study.galleryTopAlignedIndices?.includes(index) ? styles['img-15-top'] : ''} ${study.galleryContainIndices?.includes(index) ? styles['img-15-contain'] : ''}`}
+                            className={`${styles['img-15']} ${study.galleryTopAlignedIndices?.includes(index) ? styles['img-15-top'] : ''} ${study.galleryContainIndices?.includes(index) ? styles['img-15-contain'] : ''} ${study.galleryCenterIndices?.includes(index) ? styles['img-15-centered'] : ''}`}
                             src={src}
                             alt=""
                             referrerPolicy="no-referrer"
