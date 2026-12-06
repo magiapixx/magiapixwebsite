@@ -184,12 +184,10 @@ export const CASE_STUDIES: Record<WorkSlug, CaseStudyData> = {
     galleryImages: [
       '/src/assets/images/javaheat_white_logo_1796484680473.webp',
       '/assets/aistudio/Gemini_Generated_Image_dgyh8hdgyh8hdgyh_18332ba9.webp',
-      '/assets/aistudio/Gemini_Generated_Image_nwcusdnwcusdnwcu_6f6c6fa5.webp',
-      'https://framerusercontent.com/images/GseMenoRjwfTQZCvi7DNWP0ZFgw.png?width=898&height=1200',
+      '/assets/aistudio/Gemini_Generated_Image_7hxd427hxd427hxd_0d214cc9.webp',
       'https://framerusercontent.com/images/hGUB4bwROyNRGhLqlovAxryiI.png?width=876&height=1200',
     ],
     galleryLayout: 'single-16-9',
-    galleryTopAlignedIndices: [3, 4],
     nextSlug: 'veloura',
     nextTitle: 'Veloura',
     nextImage: '/assets/aistudio/veloura-red-lip-collection.webp',
