@@ -4981,6 +4981,14 @@
   width: 100%;
 }
 
+.project-image-blurred {
+  filter: blur(8px);
+}
+
+.project-card-disabled {
+  pointer-events: none;
+}
+
 .project-title-5 {
   background-color: rgba(0, 0, 0, 0);
   background-position: 0% 0%;
