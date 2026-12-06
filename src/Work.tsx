@@ -167,7 +167,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                           </div>
                         </div>
                         <div className={styles["project-details-2"]} {...asyncRevealProps(0, { baseMs: 70 })}>
-                          <h2 className={styles["h3-4"]}>Coming soon</h2>
+                          <h2 className={styles["project-coming-soon"]}>Coming soon</h2>
                         </div>
                       </div>
                     </div>
@@ -185,7 +185,7 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                           </div>
                         </div>
                         <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 140 })}>
-                          <h2 className={styles["h3-5"]}>Coming soon</h2>
+                          <h2 className={styles["project-coming-soon"]}>Coming soon</h2>
                         </div>
                       </div>
                     </div>

@@ -2187,7 +2187,7 @@
   grid-auto-flow: row;
   height: auto;
   min-height: 32px;
-  justify-content: space-between;
+  justify-content: flex-end;
   object-fit: fill;
   overflow: clip;
   place-items: center normal;
@@ -4987,6 +4987,15 @@
 
 .project-card-disabled {
   pointer-events: none;
+}
+
+.project-coming-soon {
+  color: rgb(0, 0, 0);
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.96px;
+  line-height: 21.6px;
 }
 
 .project-title-5 {
@@ -8551,6 +8560,12 @@
     font-size: 32px;
     line-height: 1.05;
     letter-spacing: -1.2px;
+  }
+
+  .project-coming-soon {
+    font-size: 16px;
+    line-height: 1.05;
+    letter-spacing: -0.6px;
   }
 
   .button,

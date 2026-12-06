@@ -13,7 +13,13 @@ import styles from './styles.module.css';
 
 const EASE = [0.44, 0, 0.15, 1] as const;
 
-export default function TestimonialSection({ slots = [] }: { slots?: string[] }) {
+export default function TestimonialSection({
+  slots = [],
+  imageOverrides,
+}: {
+  slots?: string[];
+  imageOverrides?: readonly string[];
+}) {
   void slots;
   const sectionRef = useRef<HTMLDivElement>(null);
   const isInView = useInView(sectionRef, { amount: 0.12 });
@@ -28,13 +34,16 @@ export default function TestimonialSection({ slots = [] }: { slots?: string[] })
 
   const total = TESTIMONIALS.length;
   const current = TESTIMONIALS[index];
+  const currentImage = imageOverrides?.[index] ?? current.image;
+  const currentImageAlt = imageOverrides?.[index] ? 'Editorial portrait' : current.author;
 
   useEffect(() => {
-    for (const item of TESTIMONIALS) {
+    const images = imageOverrides ?? TESTIMONIALS.map((item) => item.image);
+    for (const image of images) {
       const preload = new Image();
-      preload.src = item.image;
+      preload.src = image;
     }
-  }, []);
+  }, [imageOverrides]);
 
   useEffect(() => {
     if (!isInView || isPaused || total <= 1) return;
@@ -95,8 +104,8 @@ export default function TestimonialSection({ slots = [] }: { slots?: string[] })
               <motion.img
                 key={current.author}
                 className={styles['img']}
-                src={current.image}
-                alt={current.author}
+                src={currentImage}
+                alt={currentImageAlt}
                 initial={{ opacity: 0, scale: prefersReducedMotion ? 1 : 1.05 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: prefersReducedMotion ? 1 : 0.98 }}

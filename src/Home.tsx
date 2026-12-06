@@ -16,7 +16,7 @@ import NarrativeReveal from "./NarrativeReveal"
 import { asyncRevealProps } from "./asyncReveal"
 import { useTextAnimation } from "./TextAnimationContext"
 import { getHeroMotionProps } from "./textAnimations"
-import { CASE_STUDIES } from "./data/siteData"
+import { CASE_STUDIES, HOME_PAGE_IMAGES } from "./data/siteData"
 
 export default function Home({ slots = [] }: { slots?: string[] }) {
   const { heroPreset, replayVersion } = useTextAnimation()
@@ -70,7 +70,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                       transition={{ duration: 1.0, ease: [0.44, 0, 0.15, 1] }}
                       style={{ scale: heroImageScale, y: heroImageY }}
                     >
-                      <img className={styles["img-4"]} src={slots[1] ?? "https://framerusercontent.com/images/72d4Fh1D0GiColoi2KroVYzZ8.png?scale-down-to=1024&width=1440&height=1736"} alt="" />
+                      <img className={styles["img-4"]} src={slots[1] ?? HOME_PAGE_IMAGES.hero} alt="" />
                     </motion.div>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                   <div className={styles["div-42"]}>
                     <div className={styles["div-48"]}>
                       <div className={styles["div-49"]}>
-                        <img className={styles["img-5"]} src={slots[3] ?? "https://framerusercontent.com/images/GEHFKoIbxvW6LCNPGzsSiPssY.jpg?width=718&height=895"} alt="" />
+                        <img className={styles["img-5"]} src={slots[3] ?? HOME_PAGE_IMAGES.about} alt="" />
                       </div>
                     </div>
                   </div>
@@ -231,7 +231,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                         </div>
                       </div>
                       <div className={styles["project-details-2"]} {...asyncRevealProps(0, { baseMs: 70 })}>
-                        <h3 className={styles["h3-4"]}>Coming soon</h3>
+                        <h3 className={styles["project-coming-soon"]}>Coming soon</h3>
                       </div>
                     </div>
                   </div>
@@ -248,7 +248,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                           </div>
                         </div>
                         <div className={styles["project-details"]} {...asyncRevealProps(0, { baseMs: 140 })}>
-                          <h3 className={styles["h3-5"]}>Coming soon</h3>
+                          <h3 className={styles["project-coming-soon"]}>Coming soon</h3>
                         </div>
                       </div>
                     </div>
@@ -279,7 +279,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                 <div className={styles["content-3"]}>
                   <div className={styles["services-hover"]}>
                     <div className={styles["div-42"]}>
-                      <ServicesShowcase />
+                      <ServicesShowcase imageOverrides={HOME_PAGE_IMAGES.services} />
                     </div>
                   </div>
                 </div>
@@ -297,14 +297,14 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               <div className={styles["testimonial"]}>
                 <div className={styles["div-42"]}>
                   <div className={styles["div-63"]}>
-                    <TestimonialSection slots={["https://framerusercontent.com/images/BCLLeDwONRFMBaVwU97i3beBdk.jpg?scale-down-to=1024&width=978&height=1200","“","She understood our vision perfectly and brought it to life with creativity and care. The final result exceeded our expectations.","Yinka Arowolo","Founder"]} />
+                    <TestimonialSection imageOverrides={HOME_PAGE_IMAGES.testimonials} />
                   </div>
                 </div>
               </div>
             </div>
             <div className={styles["div-42"]}>
               <div className={styles["cta-2"]}>
-                <EndSection slots={["https://framerusercontent.com/images/fvT0A89RhnCfnSYibgGlHM2MzI.png?width=1280&height=1699","LET’S CREATE","SOMETHING","MEANINGFUL","Contact"]} />
+                <EndSection slots={[HOME_PAGE_IMAGES.cta, "LET’S CREATE", "SOMETHING", "MEANINGFUL", "Contact", HOME_PAGE_IMAGES.ctaAlt]} />
               </div>
             </div>
             <div className={styles["div-64"]} />

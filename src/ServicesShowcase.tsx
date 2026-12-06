@@ -5,7 +5,11 @@ import { asyncRevealProps } from './asyncReveal';
 import { useTextAnimation } from './TextAnimationContext';
 import styles from './styles.module.css';
 
-export default function ServicesShowcase() {
+export default function ServicesShowcase({
+  imageOverrides = [],
+}: {
+  imageOverrides?: readonly string[];
+}) {
   const [activeIndex, setActiveIndex] = useState(0);
   const activeService = SERVICES[activeIndex];
   const { interactivePreset } = useTextAnimation();
@@ -72,7 +76,7 @@ export default function ServicesShowcase() {
           >
             <img
               className={styles['img-11']}
-              src={activeService.image}
+              src={imageOverrides[activeIndex] ?? activeService.image}
               alt={activeService.alt}
             />
           </motion.div>

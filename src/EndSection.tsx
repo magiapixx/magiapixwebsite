@@ -26,7 +26,7 @@ export default function EndSection({ slots = [] }: { slots?: string[] }) {
               slots[0] ??
               'https://framerusercontent.com/images/fvT0A89RhnCfnSYibgGlHM2MzI.png?width=1280&height=1699'
             }
-            alt="model portrait"
+            alt={slots[5] ?? 'model portrait'}
           />
         </div>
       </motion.div>

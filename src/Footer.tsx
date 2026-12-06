@@ -75,23 +75,6 @@ export default function Footer({ slots = [] }: { slots?: string[] }) {
             </div>
           </div>
           <div className={styles["name-2"]}>
-            <div className={styles["div-31"]}>
-              <div className={styles["desktop-4"]}>
-                <div className={styles["div-32"]} {...asyncRevealProps(0, { stepMs: 70, baseMs: 160 })}>
-                  <p className={styles["p-7"]}>{slots[10] ?? "Designed by"}</p>
-                </div>
-                <div className={styles["div-33"]}>
-                  <div className={styles["div-34"]}>
-                    <img className={styles["img-3"]} src={slots[11] ?? "https://framerusercontent.com/images/uNMWjq9rMQXg01hjnRX0T6EoV8.png?scale-down-to=512&width=1080&height=1080"} alt="" />
-                  </div>
-                </div>
-                <div className={styles["div-35"]} {...asyncRevealProps(1, { stepMs: 70, baseMs: 160 })}>
-                  <div className={styles["p-8"]}>
-                    <a className={styles["a-2"]} href="https://x.com/47thegreat_">{slots[12] ?? "Akinbinu Akintayo"}</a>
-                  </div>
-                </div>
-              </div>
-            </div>
             <a
               className={`${styles["div-36"]} kudi-up-link`}
               href="./"

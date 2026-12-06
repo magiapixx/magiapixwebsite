@@ -32,6 +32,27 @@ export interface CaseStudyData {
   nextImage: string;
 }
 
+export const HOME_PAGE_IMAGES = {
+  hero:
+    'https://images.unsplash.com/photo-1727341557146-4abab94d0812?auto=format&fit=crop&w=1440&q=85',
+  about:
+    'https://images.unsplash.com/photo-1701259057784-e154c9c55d59?auto=format&fit=crop&w=900&q=85',
+  services: [
+    'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=1200&q=80',
+  ],
+  testimonials: [
+    'https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&w=900&q=80',
+    'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80',
+    'https://images.unsplash.com/photo-1632765854612-9b02b6ec2b15?auto=format&fit=crop&w=900&q=80',
+  ],
+  cta: 'https://images.unsplash.com/photo-1477346611705-65d1883cee1e?auto=format&fit=crop&w=1600&q=85',
+  ctaAlt: 'Red mountain ridges at dusk',
+} as const;
+
 export const SERVICES: ServiceItem[] = [
   {
     id: 'brand-identity',
