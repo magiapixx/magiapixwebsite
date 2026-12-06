@@ -1,0 +1,8648 @@
+.primary {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 12px;
+  width: 24px;
+}
+
+.top {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: 4px;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 2px;
+  width: 24px;
+}
+
+.circle1 {
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 100%;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 4px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 2px 2px;
+  width: 4px;
+}
+
+.mobile {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  justify-content: flex-end;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 73.7656px 10.7969px;
+  width: 147.531px;
+}
+
+.div {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 59.7656px 10.7969px;
+  white-space: pre;
+  width: 119.531px;
+}
+
+.p {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  letter-spacing: -0.72px;
+  line-height: 21.6px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 59.7656px 10.7969px;
+  white-space: pre;
+  width: 119.531px;
+}
+
+.div-2 {
+  aspect-ratio: 1 / 1;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 20px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 10px 10px;
+  width: 20px;
+}
+
+.svg {
+  aspect-ratio: 1 / 1;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 20px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: relative;
+  text-align: start;
+  transform-origin: 10px 10px;
+  width: 20px;
+}
+
+.default {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-right: 20px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: auto;
+  min-width: 0;
+}
+
+.h1 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.div-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 48px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 24px 24px;
+  width: 48px;
+}
+
+.div-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 48px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 24px 24px;
+  width: 48px;
+}
+
+.svg-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 48px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: static;
+  text-align: start;
+  transform-origin: 24px 24px;
+  width: 48px;
+}
+
+.desktop-1 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: clamp(32px, 6.9vw, 100px);
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: stretch center;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 555 / 724;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 40.8%;
+  max-width: 720px;
+}
+
+.variant-1 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img {
+  aspect-ratio: auto 978 / 1200;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.content {
+  align-items: flex-start;
+  align-self: stretch;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.n {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 280px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -5.6px;
+  line-height: 0.8;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.working-with-them-was-seamless-from-start-to-finish-they-understood-our-vision-elevated-it-with-thoughtful-design-and-delivered-results-that-truly-set-our-brand-apart {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  max-width: 600px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.h2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.div-8 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 53px;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-9 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 5px;
+  grid-auto-flow: row;
+  height: 53px;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: visible;
+  padding-bottom: 4px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 50%;
+  width: auto;
+}
+
+.aisha-okafor {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 50%;
+  white-space: pre;
+  width: auto;
+}
+
+.h4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 50% 50%;
+  white-space: pre;
+  width: auto;
+}
+
+.founder {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 20px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 50%;
+  white-space: pre;
+  width: auto;
+}
+
+.p-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(102, 102, 102);
+  color: rgb(102, 102, 102);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 20px;
+  font-stretch: 100%;
+  font-weight: 500;
+  grid-auto-flow: row;
+  height: 20px;
+  letter-spacing: -0.4px;
+  line-height: 20px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 37.6016px 10px;
+  white-space: pre;
+  width: auto;
+}
+
+.div-10 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 12px;
+  grid-auto-flow: row;
+  height: 40px;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 46px 20px;
+  width: 92px;
+}
+
+.previous {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 40px;
+  object-fit: fill;
+  opacity: 0.5;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 20px 20px;
+  transform: matrix(-1, 0, 0, -1, 0, 0);
+  width: 40px;
+}
+
+.desktop {
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 50%;
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: 40px;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 20px 20px;
+  width: 40px;
+}
+
+.arrow {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 15px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 9px 7.5px;
+  width: 18px;
+}
+
+.div-11 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 15px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 9px 7.5px;
+  width: 18px;
+}
+
+.svg-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 15px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: static;
+  text-align: start;
+  transform-origin: 9px 7.5px;
+  width: 18px;
+}
+
+.next {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 40px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 20px 20px;
+  width: 40px;
+}
+
+.desktop-2 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: 800px;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.bg-colour {
+  background-color: rgba(18, 18, 18, 0.2);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 1;
+}
+
+.bg-image {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 0;
+}
+
+.div-12 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-2 {
+  aspect-ratio: auto 1280 / 1699;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-13 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  padding: 0 24px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+  max-width: 100%;
+  z-index: 1;
+}
+
+.let-s-make-something-amazing-together {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+  max-width: 100%;
+}
+
+.h1-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: center;
+  transform-origin: center center;
+  white-space: pre-line;
+  width: auto;
+  max-width: 100%;
+}
+
+.span {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: center;
+  transform-origin: 0px 0px;
+  white-space: pre;
+}
+
+.br {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: center;
+  transform-origin: 0px 0px;
+  white-space: pre;
+}
+
+.div-14 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 61.9844px 12px;
+  width: 123.969px;
+}
+
+.desktop-white {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-end;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 61.9844px 12px;
+  width: 123.969px;
+}
+
+.div-15 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 45.9844px 10.7969px;
+  white-space: pre;
+  width: 91.9688px;
+}
+
+.p-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  letter-spacing: -0.72px;
+  line-height: 21.6px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 45.9844px 10.7969px;
+  white-space: pre;
+  width: 91.9688px;
+}
+
+.div-16 {
+  aspect-ratio: 1 / 1;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 12px;
+  width: 24px;
+}
+
+.desktop-3 {
+  align-items: flex-start;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  max-width: 1800px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.wrapper {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.info {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 148px;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-17 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 36px;
+  grid-auto-flow: row;
+  height: 148px;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 118px 74px;
+  width: 236px;
+}
+
+.menu {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: 148px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50px 74px;
+  width: 100px;
+}
+
+.div-18 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 17.2266px 8px;
+  white-space: pre;
+  width: 34.4531px;
+}
+
+.p-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgba(0, 0, 0, 0.5);
+  color: rgba(0, 0, 0, 0.5);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: 16px;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 17.2266px 8px;
+  white-space: pre;
+  width: 34.4531px;
+}
+
+.div-19 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 4px;
+  grid-auto-flow: row;
+  height: 108px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 45.1406px 54px;
+  width: 90.2812px;
+}
+
+.div-20 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 32.5859px 12px;
+  white-space: pre;
+  width: 65.1719px;
+}
+
+.h4-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 32.5859px 12px;
+  white-space: pre;
+  width: 65.1719px;
+}
+
+.a {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: pre;
+}
+
+.div-21 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 29.0859px 12px;
+  white-space: pre;
+  width: 58.1719px;
+}
+
+.h4-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 29.0859px 12px;
+  white-space: pre;
+  width: 58.1719px;
+}
+
+.div-22 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 35.125px 12px;
+  white-space: pre;
+  width: 70.25px;
+}
+
+.h4-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 35.125px 12px;
+  white-space: pre;
+  width: 70.25px;
+}
+
+.div-23 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 45.1406px 12px;
+  white-space: pre;
+  width: 90.2812px;
+}
+
+.h4-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 45.1406px 12px;
+  white-space: pre;
+  width: 90.2812px;
+}
+
+.div-24 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 24.7656px 8px;
+  white-space: pre;
+  width: 49.5312px;
+}
+
+.p-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgba(0, 0, 0, 0.5);
+  color: rgba(0, 0, 0, 0.5);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: 16px;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 24.7656px 8px;
+  white-space: pre;
+  width: 49.5312px;
+}
+
+.div-25 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 4px;
+  grid-auto-flow: row;
+  height: 108px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 57.7266px 54px;
+  width: 115.453px;
+}
+
+.div-26 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 57.7266px 12px;
+  white-space: pre;
+  width: 115.453px;
+}
+
+.h4-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 57.7266px 12px;
+  white-space: pre;
+  width: 115.453px;
+}
+
+.div-27 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 44.6641px 12px;
+  white-space: pre;
+  width: 89.3281px;
+}
+
+.h4-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 44.6641px 12px;
+  white-space: pre;
+  width: 89.3281px;
+}
+
+.div-28 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 56.1875px 12px;
+  white-space: pre;
+  width: 112.375px;
+}
+
+.h4-8 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 56.1875px 12px;
+  white-space: pre;
+  width: 112.375px;
+}
+
+.div-29 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 48.1406px 12px;
+  white-space: pre;
+  width: 96.2812px;
+}
+
+.h4-9 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 48.1406px 12px;
+  white-space: pre;
+  width: 96.2812px;
+}
+
+.name {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-top: 100px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-30 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.svg-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 1205 / 208;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: 100%;
+}
+
+.svg-4 svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.name-2 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 32px;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-31 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 32px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 137.727px 16px;
+  width: 275.453px;
+}
+
+.desktop-4 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: 32px;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 137.727px 16px;
+  width: 275.453px;
+}
+
+.div-32 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 47.1641px 8px;
+  white-space: pre;
+  width: 94.3281px;
+}
+
+.p-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: 16px;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 47.1641px 8px;
+  white-space: pre;
+  width: 94.3281px;
+}
+
+.div-33 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 100px;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 32px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 16px 16px;
+  width: 32px;
+}
+
+.div-34 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 100px;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 32px;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: 16px 16px;
+  width: 32px;
+}
+
+.img-3 {
+  aspect-ratio: auto 1080 / 1080;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 100px;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 32px;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: 16px 16px;
+  width: 32px;
+}
+
+.div-35 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 66.5625px 8px;
+  white-space: pre;
+  width: 133.125px;
+}
+
+.p-8 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: 16px;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 66.5625px 8px;
+  white-space: pre;
+  width: 133.125px;
+}
+
+.a-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: pre;
+}
+
+.div-36 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 61.7031px 12px;
+  width: 123.406px;
+}
+
+.div-37 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 22px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 49.7031px 11px;
+  white-space: pre;
+  width: 99.4062px;
+}
+
+.p-9 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 255, 255, 0.7);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Switzer, "Switzer Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 20px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: 22px;
+  letter-spacing: -0.6px;
+  line-height: 22px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 49.7031px 11px;
+  white-space: pre;
+  width: 99.4062px;
+}
+
+.a-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Switzer, "Switzer Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 20px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  letter-spacing: -0.6px;
+  line-height: 22px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: pre;
+}
+
+.div-38 {
+  aspect-ratio: 1 / 1;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 12px;
+  width: 24px;
+}
+
+.div-39 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.logo {
+  aspect-ratio: 0.6 / 1;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  bottom: -2px;
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 20px;
+  left: 6px;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  right: -6px;
+  text-align: start;
+  top: -2px;
+  transform-origin: 6px 10px;
+  transform: matrix(1, 0, 0, 1, -6, 0);
+  width: 12px;
+}
+
+.text {
+  aspect-ratio: 9.7 / 1;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 10px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 48.5px 5px;
+  width: 97px;
+}
+
+.div-40 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-41 {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 100vh;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.navigation {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  bottom: auto;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 76px;
+  left: 0px;
+  mix-blend-mode: difference;
+  object-fit: fill;
+  overflow: visible;
+  position: fixed;
+  right: 0px;
+  text-align: start;
+  top: 0px;
+  transform-origin: 50% 38px;
+  transform: none;
+  width: 100%;
+  z-index: 2;
+}
+
+.div-42 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: contents;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 50% 50%;
+}
+
+.desktop-5 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 76px;
+  justify-content: flex-start;
+  margin: 0 auto;
+  max-width: none;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  padding-left: 40px;
+  padding-right: 40px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 38px;
+  width: 100%;
+}
+
+.container {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 76px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 38px;
+  width: 100%;
+}
+
+.contents {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 76px;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 38px;
+  width: 100%;
+}
+
+.left {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 88px;
+  grid-auto-flow: row;
+  height: 36px;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+  min-width: 0;
+}
+
+.logo-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: left center;
+  width: auto;
+}
+
+.div-43 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: left center;
+  white-space: pre;
+  width: auto;
+}
+
+.h4-10 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: "Inter Display", "Inter Display Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: left center;
+  white-space: pre;
+  width: auto;
+}
+
+.content-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 64px;
+  grid-auto-flow: row;
+  height: 36px;
+  justify-content: flex-start;
+  min-height: 36px;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+  min-width: 0;
+}
+
+.right {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 40px;
+  grid-auto-flow: row;
+  height: 24px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 12px;
+  width: 24px;
+}
+
+.div-44 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 12px 12px;
+  width: 24px;
+}
+
+.div-45 {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: contents;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: min-content;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+}
+
+.hero {
+  align-items: center;
+  background-color: rgb(255, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100vh;
+  justify-content: flex-end;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 760px;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.hero-details {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: clamp(32px, 5.5vh, 64px);
+  grid-auto-flow: row;
+  height: 100%;
+  justify-content: flex-end;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 16px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 120px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.hero-image {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 360 / 434;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: clamp(240px, 25vw, 360px);
+}
+
+.div-46 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-4 {
+  aspect-ratio: auto 1440 / 1736;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-47 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 8px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.svg-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 1185 / 196;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: 100%;
+}
+
+.svg-5 svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 160px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 80px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.container-2 {
+  align-items: flex-start;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.big-text {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  max-width: 952px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.h2-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.bottom {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  padding-top: 16px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-48 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 318px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 132.5px 159px;
+  width: 265px;
+}
+
+.div-49 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 318px;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: 132.5px 159px;
+  width: 265px;
+}
+
+.img-5 {
+  aspect-ratio: auto 718 / 895;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 318px;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: 132.5px 159px;
+  width: 265px;
+}
+
+.space {
+  align-self: stretch;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 3 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.text-card-wrapper {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 3 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 48px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.div-50 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  max-width: 270px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-10 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-11 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.br-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: pre-wrap;
+}
+
+.p-12 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.button-wrapper {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 3 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-end;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.div-51 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 21.5938px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 73.7656px 10.7969px;
+  width: 147.531px;
+}
+
+.case-studies-index {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 72px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 160px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.works-header {
+  align-items: flex-end;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 80px;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  padding-bottom: 16px;
+  place-items: flex-end normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.services-4 .works-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.section-label {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h2-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.section-label-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-13 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 39.1016px 12px;
+  white-space: pre;
+  width: 78.2031px;
+}
+
+.projects {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 72px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.projects-one-and-two {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 32px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.case-study-one {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 47.5%;
+}
+
+.project-card {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cover-image-window {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 646 / 700;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-52 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: contents;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 50% 50%;
+}
+
+.div-53 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-54 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-6 {
+  aspect-ratio: auto 1600 / 1280;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-details {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 4px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-row {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.services {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  opacity: 0.55;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-14 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.case-study-two {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 33.45%;
+}
+
+.project-card-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cover-image-window-2 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 455 / 555;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-55 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-56 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-7 {
+  aspect-ratio: auto 2000 / 1500;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-details-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 4px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-row-2 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h3-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.services-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  opacity: 0.55;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-15 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.case-study-three {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 82.35%;
+}
+
+.project-card-3 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cover-image-window-3 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  aspect-ratio: 1120 / 700;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-57 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-58 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-8 {
+  aspect-ratio: auto 1800 / 1200;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-details-3 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h3-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.service-details {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-end;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.services-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  opacity: 0.55;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-16 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 104.383px 12px;
+  white-space: pre;
+  width: 208.766px;
+}
+
+.img-9 {
+  aspect-ratio: auto 2000 / 1600;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h3-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.img-10 {
+  aspect-ratio: auto 2000 / 1600;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h3-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 43.2px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.cta {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-top: 36px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.all-works-cta {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.services-4 {
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 72px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 588px;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 100px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.section-label-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h2-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-17 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.services-5 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: clamp(20px, 3vw, 48px);
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  padding-top: 20px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.section-label-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-width: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: auto;
+}
+
+.p-18 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 16px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.64px;
+  line-height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.content-3 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1.42 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 12px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-width: 0;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.services-hover {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-width: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-59 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  object-fit: fill;
+  overflow: visible;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.ul {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 1 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 2px;
+  grid-auto-flow: row;
+  height: auto;
+  min-width: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.li {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: list-item;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.button {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 53.76px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: left;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.span-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 53.76px;
+  margin-bottom: -4px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  padding-bottom: 4px;
+  position: static;
+  text-align: left;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.span-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-size: 48px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -1.92px;
+  line-height: 53.76px;
+  object-fit: fill;
+  opacity: 0.3;
+  overflow: visible;
+  position: static;
+  text-align: left;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-60 {
+  aspect-ratio: 1 / 1;
+  background-color: rgba(255, 255, 255, 0.06);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: clamp(190px, 15.5vw, 240px);
+}
+
+.div-61 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 2;
+}
+
+.img-11 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-62 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  visibility: hidden;
+  width: 100%;
+  z-index: 0;
+}
+
+.img-12 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  visibility: hidden;
+  width: 100%;
+}
+
+.testimonials {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 72px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 160px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.section-label-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.h2-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.testimonial {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-top: 24px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-63 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cta-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: clamp(620px, 56vw, 860px);
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 1;
+}
+
+.div-64 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 0px 0px;
+}
+
+.div-65 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+}
+
+.div-66 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0px 0px;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 0px 0px;
+}
+
+.div-67 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.variant-1-2 {
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  border-radius: 100px;
+  bottom: auto;
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  left: 0;
+  mix-blend-mode: difference;
+  object-fit: fill;
+  opacity: 0;
+  overflow: visible;
+  pointer-events: none;
+  position: fixed;
+  right: auto;
+  text-align: start;
+  top: 0;
+  transform-origin: 8px 8px;
+  transform: matrix(1, 0, 0, 1, -8, -8);
+  width: 16px;
+  z-index: 13;
+}
+
+.div-68 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  bottom: 0px;
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 78px;
+  justify-content: flex-end;
+  left: 0px;
+  object-fit: fill;
+  overflow: visible;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  pointer-events: none;
+  position: fixed;
+  right: 0px;
+  text-align: start;
+  top: auto;
+  transform-origin: 50% 39px;
+  width: 100%;
+  z-index: 2147483647;
+}
+
+.light {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: 38px;
+  object-fit: fill;
+  overflow: visible;
+  pointer-events: auto;
+  position: relative;
+  text-align: start;
+  transform-origin: 70px 19px;
+  width: 140px;
+}
+
+.backdrop {
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  border-radius: 10px;
+  bottom: 1px;
+  box-shadow: rgba(0, 0, 0, 0.17) 0px 0.602187px 1.56569px -1.5px, rgba(0, 0, 0, 0.14) 0px 2.28853px 5.95019px -3px, rgba(0, 0, 0, 0.02) 0px 10px 26px -4.5px;
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 36px;
+  left: 1px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: absolute;
+  right: 1px;
+  text-align: start;
+  top: 1px;
+  transform-origin: 69px 18px;
+  width: 138px;
+}
+
+.content-4 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  bottom: 3px;
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: 16px;
+  justify-content: flex-start;
+  left: 70px;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: absolute;
+  right: -49px;
+  text-align: start;
+  top: 19px;
+  transform-origin: 59.5px 8px;
+  transform: matrix(1, 0, 0, 1, -59.5, -8);
+  width: 119px;
+}
+
+.div-69 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 16px;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 6px 8px;
+  width: 12px;
+}
+
+.p-19 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  bottom: -27px;
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 70px;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  top: -27px;
+  transform-origin: 59.5px 35px;
+  transform: matrix(0.001, 0, 0, 0.001, 0, 0);
+  width: 119px;
+}
+
+.bottom-2 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  border-radius: 11px;
+  box-shadow: rgb(0, 0, 0) 0px 0px 0px 1px inset;
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 38px;
+  object-fit: fill;
+  opacity: 0.06;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: 70px 19px;
+  width: 140px;
+}
+
+.border {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  border-radius: 11px;
+  box-shadow: rgb(0, 0, 0) 0px 0px 0px 1px inset;
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 38px;
+  object-fit: fill;
+  opacity: 0.04;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: 70px 19px;
+  width: 140px;
+}
+
+.div-70 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 0;
+  left: 0;
+  object-fit: fill;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  right: auto;
+  text-align: start;
+  top: 0;
+  transform-origin: 0px 0px;
+  width: 0;
+  z-index: 0;
+}
+
+.svg-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+}
+
+.svg-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 15px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: static;
+  text-align: start;
+  transform-origin: 9px 7.5px;
+  width: 18px;
+}
+
+.svg-8 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  object-fit: fill;
+  overflow: hidden;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+}
+
+.div-71 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  bottom: auto;
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 8px;
+  grid-auto-flow: row;
+  height: 30px;
+  left: auto;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: fixed;
+  right: 10px;
+  text-align: start;
+  top: 50%;
+  transform-origin: 15px 15px;
+  transform: translateY(-50%);
+  width: 30px;
+  z-index: 2147483647;
+}
+
+.span-4 {
+  background-color: rgba(34, 34, 34, 0.8);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  border-radius: 8px;
+  bottom: 3.5px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px;
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: "Inter Variable UI", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif, emoji, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 450;
+  grid-auto-flow: row;
+  height: 23px;
+  left: -103px;
+  object-fit: fill;
+  opacity: 0;
+  overflow: visible;
+  padding-bottom: 4px;
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 4px;
+  position: fixed;
+  right: 40px;
+  text-align: start;
+  top: 3.5px;
+  transform-origin: 46.5px 11.5px;
+  width: 93px;
+}
+
+.button-2 {
+  align-items: center;
+  background-color: rgba(34, 34, 34, 0.8);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px;
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 30px;
+  justify-content: center;
+  object-fit: fill;
+  overflow: visible;
+  place-items: center normal;
+  position: static;
+  text-align: start;
+  transform-origin: 15px 15px;
+  width: 30px;
+}
+
+.svg-9 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 14px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: hidden;
+  position: static;
+  text-align: start;
+  transform-origin: 7px 7px;
+  width: 14px;
+}
+
+.iframe {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  clip-path: circle(1px at calc(100% - 1px) calc(100% - 1px));
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100vh;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  pointer-events: none;
+  position: fixed;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 2147483646;
+}
+
+.div-72 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-73 {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 100vh;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-74 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: contents;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: min-content;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 50%;
+}
+
+.case-studies-index-2 {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 72px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 160px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 240px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.top-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 10px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.section-label-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.h2-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.br-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: pre-wrap;
+}
+
+.div-75 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-76 {
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 100vh;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.case-study-content {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cover {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: clamp(500px, 50vw, 820px);
+  justify-content: flex-end;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-77 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-13 {
+  aspect-ratio: auto 1600 / 1280;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.cover-overlay {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: linear-gradient(rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.72) 100%);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.project-title-group {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+  z-index: 1;
+}
+
+.project-title-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.h1-3 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.project-meta {
+  align-items: flex-end;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-end normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.services-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: auto;
+}
+
+.p-20 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: "Inter Display", "Inter Display Placeholder", sans-serif;
+  font-size: 18px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.54px;
+  line-height: 18px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: auto;
+}
+
+.year {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-21 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: "Inter Display", "Inter Display Placeholder", sans-serif;
+  font-size: 18px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.54px;
+  line-height: 18px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.project-narrative {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: clamp(32px, 5vw, 80px);
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 120px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 120px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.section-label-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-22 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgba(0, 0, 0, 0.5);
+  color: rgba(0, 0, 0, 0.5);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: "Inter Display", "Inter Display Placeholder", sans-serif;
+  font-size: 14px;
+  font-stretch: 100%;
+  font-weight: 600;
+  grid-auto-flow: row;
+  height: auto;
+  line-height: 14px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  text-transform: uppercase;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.div-78 {
+  align-self: stretch;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.narrative-copy {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 48px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  max-width: 600px;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.problem {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 16px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.problem-label {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.h2-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.problem-copy {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.p-23 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre-wrap;
+  width: 100%;
+}
+
+.span-5 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 0px 0px;
+  white-space: nowrap;
+}
+
+.span-6 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 8.52344px 12px;
+  white-space: nowrap;
+  width: 17.0469px;
+}
+
+.span-7 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 7.02344px 12px;
+  white-space: nowrap;
+  width: 14.0469px;
+}
+
+.span-8 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 4.52344px 12px;
+  white-space: nowrap;
+  width: 9.04688px;
+}
+
+.span-9 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 9.52344px 12px;
+  white-space: nowrap;
+  width: 19.0469px;
+}
+
+.span-10 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 2.52344px 12px;
+  white-space: nowrap;
+  width: 5.04688px;
+}
+
+.span-11 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 6.52344px 12px;
+  white-space: nowrap;
+  width: 13.0469px;
+}
+
+.span-12 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 5.02344px 12px;
+  white-space: nowrap;
+  width: 10.0469px;
+}
+
+.span-13 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 10.5234px 12px;
+  white-space: nowrap;
+  width: 21.0469px;
+}
+
+.span-14 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 6.02344px 12px;
+  white-space: nowrap;
+  width: 12.0469px;
+}
+
+.span-15 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: inline-block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: 24px;
+  letter-spacing: -0.96px;
+  line-height: 24px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 3.52344px 12px;
+  white-space: nowrap;
+  width: 7.04688px;
+}
+
+.project-images {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 20px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 160px;
+  padding-left: 40px;
+  padding-right: 40px;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.image {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: clamp(320px, 42vw, 680px);
+  min-height: 0;
+  justify-content: center;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.image-1 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  justify-content: flex-start;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.div-79 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-14 {
+  aspect-ratio: auto 876 / 1200;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-14-top {
+  object-position: 50% 0%;
+}
+
+.image-3 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: clamp(340px, 44vw, 720px);
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.image-single-16-9 {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.image-single-contain {
+  background-color: rgb(11, 11, 11);
+}
+
+.div-80 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-15 {
+  aspect-ratio: auto 876 / 1200;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-15-top {
+  object-position: 50% 15%;
+}
+
+.img-15-contain {
+  object-fit: contain;
+}
+
+.image-2 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 20px;
+  grid-auto-flow: row;
+  height: clamp(320px, 42vw, 680px);
+  justify-content: center;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.image-4 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  justify-content: flex-start;
+  max-width: 100%;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.div-81 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-16 {
+  aspect-ratio: auto 876 / 1200;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-16-top {
+  object-position: 50% 0%;
+}
+
+.image-5 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  justify-content: flex-start;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.next-project {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1800px;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  padding-bottom: 40px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 40px;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.next-2 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 32px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.next-project-header {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.next-project-label {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.p-24 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 24px;
+  font-stretch: 100%;
+  font-weight: 700;
+  grid-auto-flow: row;
+  height: auto;
+  letter-spacing: -0.72px;
+  line-height: 21.6px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  white-space: pre;
+  width: auto;
+}
+
+.div-82 {
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 48px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: center;
+  min-height: 0;
+  min-width: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: center normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: auto;
+}
+
+.next-project-content {
+  align-items: flex-end;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-end normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.next-project-link {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 1 0 0px;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  gap: 24px;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: flex-start;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.next-project-thumbnail {
+  aspect-ratio: 680 / 400;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-83 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  inset: 0;
+  object-fit: fill;
+  overflow: visible;
+  position: absolute;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.img-17 {
+  aspect-ratio: auto 2000 / 1500;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  overflow: clip;
+  position: static;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.div-84 {
+  align-items: flex-start;
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: auto;
+  justify-content: space-between;
+  min-height: 0;
+  object-fit: fill;
+  overflow: clip;
+  place-items: flex-start normal;
+  position: relative;
+  text-align: start;
+  transform-origin: center center;
+  width: 100%;
+}
+
+.next-project-title {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 238);
+  color: rgb(0, 0, 238);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  font-family: sans-serif;
+  font-size: 12px;
+  font-stretch: 100%;
+  font-weight: 400;
+  grid-auto-flow: row;
+  height: 64px;
+  justify-content: flex-start;
+  object-fit: fill;
+  overflow: visible;
+  position: relative;
+  text-align: start;
+  transform-origin: 50% 50%;
+  white-space: pre;
+  width: auto;
+}
+
+.h1-4 {
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  border-color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  display: block;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 1 auto;
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  font-size: 64px;
+  font-stretch: 100%;
+  font-weight: 800;
+  grid-auto-flow: row;
+  height: 64px;
+  letter-spacing: -3.2px;
+  line-height: 64px;
+  object-fit: fill;
+  overflow: visible;
+  position: static;
+  text-align: start;
+  transform-origin: 50% 50%;
+  white-space: pre;
+  width: auto;
+}
+
+.rv-1 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-1:not([data-in]) {
+  transform: matrix(1.2, 0, 0, 1.2, 0, 0);
+}
+
+.rv-2 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-2:not([data-in]) {
+  opacity: 0;
+  transform: matrix(1, 0, 0, 1, 0, 160);
+}
+
+.rv-3 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-3:not([data-in]) {
+  opacity: 0;
+  transform: matrix(1, 0, 0, 1, 0, 100);
+}
+
+.rv-4 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-4:not([data-in]) {
+  transform: matrix(1, 0, 0, 1, 0, 59.1422);
+}
+
+.rv-5 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-5:not([data-in]) {
+  opacity: 0.3;
+  transform: matrix(1, 0, 0, 1, 0, 59.1422);
+}
+
+.rv-6 {
+  transition: opacity 1401ms cubic-bezier(0.44, 0, 0.15, 1), transform 1401ms cubic-bezier(0.44, 0, 0.15, 1);
+}
+
+.rv-6:not([data-in]) {
+  opacity: 0.001;
+  transform: matrix(1, 0, 0, 1, 0, 0);
+}
+
+@media (max-width: 1024px) {
+  .about,
+  .case-studies-index,
+  .services-4,
+  .testimonials,
+  .desktop-3,
+  .case-studies-index-2,
+  .project-narrative,
+  .project-images,
+  .next-project {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .hero-details {
+    padding-left: 28px;
+    padding-right: 28px;
+    padding-top: 96px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .space {
+    display: none;
+  }
+
+  .text-card-wrapper,
+  .button-wrapper {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .button-wrapper {
+    justify-content: flex-start;
+  }
+
+  .services-5 {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .content-3 {
+    width: 100%;
+  }
+
+  .desktop-1 {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .desktop-1 .content {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .div-6 {
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .project-narrative {
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .div-78 {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .desktop-5 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 540px;
+  }
+
+  .hero-details {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 92px;
+    padding-bottom: 20px;
+    gap: 28px;
+  }
+
+  .about,
+  .case-studies-index,
+  .services-4,
+  .testimonials,
+  .desktop-3,
+  .case-studies-index-2,
+  .cover,
+  .project-narrative,
+  .project-images,
+  .next-project {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .case-studies-index {
+    padding-top: 64px;
+    padding-bottom: 80px;
+    gap: 40px;
+  }
+
+  .case-studies-index-2 {
+    padding-top: 120px;
+    padding-bottom: 80px;
+    gap: 40px;
+  }
+
+  .services-4 {
+    padding-top: 48px;
+    padding-bottom: 64px;
+    gap: 40px;
+    min-height: 0;
+  }
+
+  .testimonials {
+    padding-top: 48px;
+    padding-bottom: 80px;
+    gap: 40px;
+  }
+
+  .desktop-3 {
+    padding-top: 64px;
+    padding-bottom: 36px;
+    gap: 48px;
+  }
+
+  .h2-2 {
+    font-size: 30px;
+    line-height: 1.08;
+    letter-spacing: -1.1px;
+  }
+
+  .works-header {
+    gap: 12px;
+    min-height: 52px;
+    padding-bottom: 12px;
+  }
+
+  .h2-3,
+  .h2-4,
+  .h2-5,
+  .h2-6,
+  .h1-3,
+  .h1-4 {
+    font-size: clamp(28px, 8.2vw, 36px);
+    line-height: 1.02;
+    letter-spacing: -1.4px;
+    white-space: normal;
+  }
+
+  .h1-2,
+  .let-s-make-something-meaningful,
+  .span {
+    font-size: clamp(32px, 8.5vw, 48px);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    white-space: normal;
+    text-align: center;
+    width: 100%;
+  }
+
+  .h3,
+  .h3-2,
+  .h3-3,
+  .h3-4,
+  .h3-5 {
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -1.2px;
+  }
+
+  .button,
+  .span-2,
+  .span-3 {
+    font-size: 32px;
+    line-height: 1.12;
+    letter-spacing: -1.2px;
+  }
+
+  .p-2,
+  .working-with-kudi-was-a-breeze-and-her-designs-elevated-our-brand-beyond-expectations {
+    font-size: 24px;
+    line-height: 1.15;
+    letter-spacing: -0.9px;
+  }
+
+  .p-13,
+  .p-17,
+  .p-24 {
+    font-size: 18px;
+    line-height: 1.1;
+  }
+
+  .projects-one-and-two {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .case-study-one,
+  .case-study-two,
+  .case-study-three {
+    width: 100%;
+  }
+
+  .cover-image-window,
+  .cover-image-window-2,
+  .cover-image-window-3 {
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-details-3 {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .service-details {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .div-59 {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .div-60 {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .cta-2 {
+    height: 520px;
+  }
+
+  .info,
+  .name-2 {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .image,
+  .image-2 {
+    flex-direction: column;
+    height: auto;
+    gap: 16px;
+  }
+
+  .image-1,
+  .image-4,
+  .image-5 {
+    width: 100%;
+    height: 320px;
+    flex: none;
+  }
+
+  .image-3 {
+    height: 320px;
+  }
+
+  .image-single-16-9 {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .next-2 {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .next-project-header,
+  .div-82 {
+    width: 100%;
+    flex: none;
+  }
+}
+
