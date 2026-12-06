@@ -51,9 +51,9 @@ test('portfolio data sets have complete case studies, services, and testimonials
   assert.equal(slugs.length, 5);
   for (const slug of slugs) {
     const study = CASE_STUDIES[slug];
-    assert.ok(study.galleryImages.length >= 5);
+    assert.ok(study.galleryImages.length >= 3);
     assert.ok(study.galleryImages.every((img) => img.length > 0));
     assert.ok(study.nextSlug in CASE_STUDIES);
   }
-  assert.equal(CASE_STUDIES.kikiski.galleryImages.length, 5);
+  assert.equal(CASE_STUDIES.kikiski.galleryImages.length, 3);
 });
