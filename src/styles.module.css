@@ -3739,7 +3739,6 @@
   background-color: rgba(0, 0, 0, 0);
   background-position: 0% 0%;
   border-color: rgb(0, 0, 0);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.35);
   color: rgb(0, 0, 0);
   display: flex;
   flex-direction: row;
@@ -3763,8 +3762,38 @@
   width: 100%;
 }
 
-.services-4 .works-header {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+.works-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.35);
+  transform-origin: left center;
+  transform: scaleX(1);
+  transition: transform 950ms cubic-bezier(0.44, 0, 0.15, 1) 80ms;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.works-header[data-line-reveal]:not([data-in])::after {
+  transform: scaleX(0);
+}
+
+.works-header[data-line-reveal][data-in]::after {
+  transform: scaleX(1);
+}
+
+.services-4 .works-header::after {
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .works-header[data-line-reveal]::after {
+    transform: scaleX(1);
+    transition: none;
+  }
 }
 
 .section-label {

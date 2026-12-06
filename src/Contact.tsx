@@ -1,6 +1,6 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { CONTACT_DATA } from './data/siteData';
-import { asyncRevealProps } from './asyncReveal';
+import { asyncRevealProps, lineRevealProps } from './asyncReveal';
 import { useTextAnimation } from './TextAnimationContext';
 import { getHeroMotionProps } from './textAnimations';
 import ArrowUpRight from './ArrowUpRight';
@@ -115,8 +115,10 @@ export default function Contact() {
         {/* E-mail & Social Section */}
         <section className="kudi-contact-grid">
           <div
+            className="kudi-line-top"
+            {...lineRevealProps(0, { baseMs: 60, color: 'rgba(0, 0, 0, 0.15)' })}
             style={{
-              borderTop: '1px solid rgba(0, 0, 0, 0.15)',
+              ...lineRevealProps(0, { baseMs: 60, color: 'rgba(0, 0, 0, 0.15)' }).style,
               paddingTop: '24px',
               display: 'flex',
               flexDirection: 'column',
@@ -168,8 +170,10 @@ export default function Contact() {
           </div>
 
           <div
+            className="kudi-line-top"
+            {...lineRevealProps(1, { stepMs: 90, baseMs: 60, color: 'rgba(0, 0, 0, 0.15)' })}
             style={{
-              borderTop: '1px solid rgba(0, 0, 0, 0.15)',
+              ...lineRevealProps(1, { stepMs: 90, baseMs: 60, color: 'rgba(0, 0, 0, 0.15)' }).style,
               paddingTop: '24px',
               display: 'flex',
               flexDirection: 'column',
@@ -196,20 +200,22 @@ export default function Contact() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               {CONTACT_DATA.socials.map((social, idx) => {
                 const socialReveal = asyncRevealProps(idx, { stepMs: 70, baseMs: 145 });
+                const lineReveal = lineRevealProps(idx, { stepMs: 70, baseMs: 185, color: 'rgba(0, 0, 0, 0.1)' });
                 return (
                   <a
                     key={social.label}
                     href={social.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="kudi-project-card"
+                    className="kudi-project-card kudi-line-bottom"
                     data-async-reveal={socialReveal['data-async-reveal']}
+                    data-line-reveal={lineReveal['data-line-reveal']}
                     style={{
                       ...socialReveal.style,
+                      ...lineReveal.style,
                       display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
-                      borderBottom: '1px solid rgba(0, 0, 0, 0.1)',
                       paddingBottom: '12px',
                       fontFamily: '"Inter Display", Inter, sans-serif',
                       fontSize: '24px',

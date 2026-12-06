@@ -7,7 +7,7 @@ export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
 
   useEffect(() => {
     const els = Array.from(
-      document.querySelectorAll("[data-reveal], [data-async-reveal], [data-narrative-reveal]"),
+      document.querySelectorAll("[data-reveal], [data-async-reveal], [data-narrative-reveal], [data-line-reveal]"),
     )
     if (els.length === 0) return
 
@@ -16,7 +16,11 @@ export default function RevealWatcher({ routeKey }: { routeKey?: string }) {
 
     if (isReplay) {
       for (const el of els) {
-        if (el.hasAttribute("data-async-reveal") || el.hasAttribute("data-narrative-reveal")) {
+        if (
+          el.hasAttribute("data-async-reveal") ||
+          el.hasAttribute("data-narrative-reveal") ||
+          el.hasAttribute("data-line-reveal")
+        ) {
           el.removeAttribute("data-in")
         }
       }

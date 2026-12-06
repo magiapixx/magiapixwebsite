@@ -9,7 +9,7 @@ import RevealWatcher from './RevealWatcher';
 import ServicesShowcase from './ServicesShowcase';
 import Template2 from './Template2';
 import { useTextAnimation } from './TextAnimationContext';
-import { asyncRevealProps } from './asyncReveal';
+import { asyncRevealProps, lineRevealProps } from './asyncReveal';
 import { getHeroMotionProps } from './textAnimations';
 import styles from './styles.module.css';
 
@@ -160,7 +160,7 @@ export default function About() {
 
         {/* Industries */}
         <section className="kudi-about-block">
-          <div className={styles['works-header']}>
+          <div className={styles['works-header']} data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>INDUSTRIES</h2>
             </div>
@@ -171,13 +171,16 @@ export default function About() {
           <div className="kudi-about-industries">
             {ABOUT_DATA.industries.map((industry, idx) => {
               const itemReveal = asyncRevealProps(idx, { stepMs: 55, baseMs: 50, maxMs: 440 });
+              const lineReveal = lineRevealProps(idx, { stepMs: 55, baseMs: 90, maxMs: 480, color: 'rgba(0, 0, 0, 0.12)' });
               return (
                 <div
                   key={industry}
+                  className="kudi-line-bottom"
                   data-async-reveal={itemReveal['data-async-reveal']}
+                  data-line-reveal={lineReveal['data-line-reveal']}
                   style={{
                     ...itemReveal.style,
-                    borderBottom: '1px solid rgba(0, 0, 0, 0.12)',
+                    ...lineReveal.style,
                     paddingBottom: '16px',
                     fontFamily: 'Inter, sans-serif',
                     fontSize: '20px',
@@ -231,7 +234,7 @@ export default function About() {
 
         {/* Clients */}
         <section className="kudi-about-clients-block">
-          <div className={styles['works-header']}>
+          <div className={styles['works-header']} data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>CLIENTS</h2>
             </div>
@@ -242,13 +245,16 @@ export default function About() {
           <div className="kudi-about-grid-3">
             {ABOUT_DATA.clients.map((client, idx) => {
               const clientReveal = asyncRevealProps(idx, { stepMs: 70, baseMs: 50 });
+              const lineReveal = lineRevealProps(idx, { stepMs: 70, baseMs: 90, color: 'rgba(0, 0, 0, 0.12)' });
               return (
                 <div
                   key={client}
+                  className="kudi-line-bottom"
                   data-async-reveal={clientReveal['data-async-reveal']}
+                  data-line-reveal={lineReveal['data-line-reveal']}
                   style={{
                     ...clientReveal.style,
-                    borderBottom: '1px solid rgba(0, 0, 0, 0.12)',
+                    ...lineReveal.style,
                     paddingBottom: '20px',
                     fontFamily: '"Inter Display", Inter, sans-serif',
                     fontSize: '26px',
@@ -266,7 +272,7 @@ export default function About() {
 
         {/* Services Showcase (Matches Home Black Section) */}
         <div className={styles['services-4']}>
-          <div className={styles['works-header']}>
+          <div className={styles['works-header']} data-line-reveal="">
             <div className={styles['section-label-3']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-4']}>SERVICES</h2>
             </div>
@@ -293,13 +299,16 @@ export default function About() {
           <div className="kudi-about-stats-grid">
             {ABOUT_DATA.stats.map((stat, idx) => {
               const statReveal = asyncRevealProps(idx, { stepMs: 110 });
+              const lineReveal = lineRevealProps(idx, { stepMs: 110, baseMs: 40, color: 'rgba(0, 0, 0, 0.15)' });
               return (
                 <div
                   key={stat.label}
+                  className="kudi-line-top"
                   data-async-reveal={statReveal['data-async-reveal']}
+                  data-line-reveal={lineReveal['data-line-reveal']}
                   style={{
                     ...statReveal.style,
-                    borderTop: '1px solid rgba(0, 0, 0, 0.15)',
+                    ...lineReveal.style,
                     paddingTop: '28px',
                     display: 'flex',
                     flexDirection: 'column',
@@ -347,7 +356,7 @@ export default function About() {
 
         {/* Process Section (#procesS) */}
         <section id="procesS" className="kudi-about-process">
-          <div className={styles['works-header']}>
+          <div className={styles['works-header']} data-line-reveal="">
             <div className={styles['section-label']} {...asyncRevealProps(0)}>
               <h2 className={styles['h2-3']}>PROCESS</h2>
             </div>

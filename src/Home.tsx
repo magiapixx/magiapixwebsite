@@ -128,7 +128,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div className={styles["case-studies-index"]}>
-              <div className={styles["works-header"]}>
+              <div className={styles["works-header"]} data-line-reveal="">
                 <div className={styles["section-label"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-3"]}>{slots[6] ?? "WORKS"}</h2>
                 </div>
@@ -264,7 +264,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div id="serviceS" className={styles["services-4"]}>
-              <div className={styles["works-header"]}>
+              <div className={styles["works-header"]} data-line-reveal="">
                 <div className={styles["section-label-3"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-4"]}>{slots[23] ?? "SERVICES"}</h2>
                 </div>
@@ -286,7 +286,7 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
               </div>
             </div>
             <div className={styles["testimonials"]}>
-              <div className={styles["works-header"]}>
+              <div className={styles["works-header"]} data-line-reveal="">
                 <div className={styles["section-label-5"]} {...asyncRevealProps(0)}>
                   <h2 className={styles["h2-5"]}>{slots[36] ?? "TESTIMONIALS"}</h2>
                 </div>

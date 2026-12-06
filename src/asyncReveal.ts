@@ -26,3 +26,21 @@ export function asyncRevealProps(
     style: { '--async-delay': `${delayMs}ms` } as CSSProperties,
   };
 }
+
+export function lineRevealProps(
+  index = 0,
+  options: AsyncRevealOptions & { color?: string } = {},
+): { 'data-line-reveal': ''; style: CSSProperties } {
+  const { color, ...delayOptions } = options;
+  const delayMs = getAsyncRevealDelayMs(index, delayOptions);
+  const style: Record<string, string> = {
+    '--line-delay': `${delayMs}ms`,
+  };
+  if (color) {
+    style['--line-color'] = color;
+  }
+  return {
+    'data-line-reveal': '',
+    style: style as CSSProperties,
+  };
+}
