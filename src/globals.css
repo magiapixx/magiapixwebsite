@@ -249,47 +249,6 @@ html { scroll-behavior: auto; }
   }
 }
 
-@media (max-width: 767px) {
-  .kudi-about-bio,
-  .kudi-about-block,
-  .kudi-about-quote-grid,
-  .kudi-about-clients-block,
-  .kudi-about-stats,
-  .kudi-about-process,
-  .kudi-contact-header,
-  .kudi-contact-grid {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .kudi-about-bio {
-    padding-top: var(--section-gap);
-    padding-bottom: var(--section-gap-half);
-  }
-
-  .kudi-about-stats {
-    padding-top: var(--section-gap-half);
-    padding-bottom: var(--section-gap-half);
-  }
-
-  .kudi-about-block,
-  .kudi-about-quote-grid,
-  .kudi-about-clients-block,
-  .kudi-about-process {
-    padding-bottom: var(--section-gap-half);
-  }
-
-  .kudi-contact-header {
-    padding-top: 104px;
-    padding-bottom: var(--section-gap);
-  }
-
-  .kudi-contact-grid {
-    padding-top: var(--section-gap);
-    padding-bottom: var(--section-gap-half);
-  }
-}
-
 :root {
   --section-gap: clamp(128px, 14.13vw, 260px);
   --section-gap-half: clamp(64px, 7.065vw, 130px);

@@ -8396,66 +8396,10 @@
     gap: 28px;
   }
 
-  .about,
-  .case-studies-index,
-  .services-4,
-  .testimonials,
-  .desktop-3,
-  .case-studies-index-2,
-  .cover,
-  .project-narrative,
-  .project-images,
-  .next-project {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .about {
-    padding-top: var(--section-gap);
-    padding-bottom: var(--section-gap-half);
-  }
-
-  .case-studies-index {
-    padding-top: var(--section-gap-half);
-    padding-bottom: var(--section-gap-half);
-    gap: 40px;
-  }
-
-  .case-studies-index-2 {
-    padding-top: var(--section-gap);
-    padding-bottom: var(--section-gap-half);
-    gap: 40px;
-  }
-
-  .services-4 {
-    padding-top: var(--section-gap-half);
-    padding-bottom: var(--section-gap-half);
-    gap: 40px;
-    min-height: 0;
-  }
-
-  .testimonials {
-    padding-top: var(--section-gap-half);
-    padding-bottom: var(--section-gap-half);
-    gap: 40px;
-  }
-
-  .desktop-3 {
-    padding-top: var(--section-gap-half);
-    padding-bottom: var(--section-gap-half);
-    gap: 48px;
-  }
-
   .h2-2 {
-    font-size: 30px;
+    font-size: clamp(30px, 6.25vw, 48px);
     line-height: 1.08;
     letter-spacing: -1.1px;
-  }
-
-  .works-header {
-    gap: 12px;
-    min-height: 52px;
-    padding-bottom: 12px;
   }
 
   .h2-3,
@@ -8464,21 +8408,19 @@
   .h2-6,
   .h1-3,
   .h1-4 {
-    font-size: clamp(28px, 8.2vw, 36px);
+    font-size: clamp(28px, 8.2vw, 64px);
     line-height: 1.02;
-    letter-spacing: -1.4px;
+    letter-spacing: clamp(-3px, -0.36vw, -1.4px);
     white-space: normal;
   }
 
   .h1-2,
   .let-s-make-something-meaningful,
   .span {
-    font-size: clamp(32px, 8.5vw, 48px);
+    font-size: clamp(32px, 8.5vw, 64px);
     line-height: 1.05;
     letter-spacing: -0.03em;
     white-space: normal;
-    text-align: center;
-    width: 100%;
   }
 
   .h3,
@@ -8486,13 +8428,13 @@
   .h3-3,
   .h3-4,
   .h3-5 {
-    font-size: 32px;
+    font-size: clamp(18px, 6.25vw, 48px);
     line-height: 1.05;
     letter-spacing: -1.2px;
   }
 
   .project-coming-soon {
-    font-size: 16px;
+    font-size: clamp(16px, 3.125vw, 24px);
     line-height: 1.05;
     letter-spacing: -0.6px;
   }
@@ -8500,105 +8442,16 @@
   .button,
   .span-2,
   .span-3 {
-    font-size: 32px;
+    font-size: clamp(32px, 6.25vw, 48px);
     line-height: 1.12;
     letter-spacing: -1.2px;
   }
 
   .p-2,
   .working-with-kudi-was-a-breeze-and-her-designs-elevated-our-brand-beyond-expectations {
-    font-size: 24px;
+    font-size: clamp(24px, 4.17vw, 32px);
     line-height: 1.15;
     letter-spacing: -0.9px;
-  }
-
-  .p-13,
-  .p-17,
-  .p-24 {
-    font-size: 18px;
-    line-height: 1.1;
-  }
-
-  .projects-one-and-two {
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .case-study-one,
-  .case-study-two,
-  .case-study-three {
-    width: 100%;
-  }
-
-  .cover-image-window,
-  .cover-image-window-2,
-  .cover-image-window-3 {
-    aspect-ratio: 4 / 3;
-  }
-
-  .img-7 {
-    object-position: right center;
-  }
-
-  .project-details-3 {
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .service-details {
-    width: 100%;
-    justify-content: space-between;
-  }
-
-  .div-59 {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .div-60 {
-    width: 100%;
-    max-width: 280px;
-  }
-
-  .info,
-  .name-2 {
-    flex-direction: column;
-    gap: 32px;
-  }
-
-  .image,
-  .image-2 {
-    flex-direction: column;
-    height: auto;
-    gap: 16px;
-  }
-
-  .image-1,
-  .image-4,
-  .image-5 {
-    width: 100%;
-    height: 320px;
-    flex: none;
-  }
-
-  .image-3 {
-    height: 320px;
-  }
-
-  .image-single-16-9 {
-    height: auto;
-    aspect-ratio: 16 / 9;
-  }
-
-  .next-2 {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .next-project-header,
-  .div-82 {
-    width: 100%;
-    flex: none;
   }
 }
 
