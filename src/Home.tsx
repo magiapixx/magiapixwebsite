@@ -292,14 +292,14 @@ export default function Home({ slots = [] }: { slots?: string[] }) {
                   <p className={styles["p-17"]}>{slots[24] ?? "©2026"}</p>
                 </div>
               </div>
-              <div className={styles["services-5"]} data-reveal-group="">
+              <div className={`${styles["services-5"]} ${styles["services-mobile-layout"]}`} data-reveal-group="">
                 <div className={styles["section-label-4"]} {...asyncRevealProps(1, { stepMs: 90 })}>
                   <p className={styles["p-18"]}>{slots[25] ?? "(WHAT WE DO)"}</p>
                 </div>
                 <div className={styles["content-3"]}>
                   <div className={styles["services-hover"]}>
                     <div className={styles["div-42"]}>
-                      <ServicesShowcase imageOverrides={HOME_PAGE_IMAGES.services} />
+                      <ServicesShowcase centered />
                     </div>
                   </div>
                 </div>

@@ -7,8 +7,10 @@ import styles from './styles.module.css';
 
 export default function ServicesShowcase({
   imageOverrides = [],
+  centered = false,
 }: {
   imageOverrides?: readonly string[];
+  centered?: boolean;
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const activeService = SERVICES[activeIndex];
@@ -38,7 +40,7 @@ export default function ServicesShowcase({
                   border: 'none',
                   padding: 0,
                   cursor: 'pointer',
-                  textAlign: 'left',
+                  textAlign: centered ? undefined : 'left',
                 }}
               >
                 <div className={styles['span-2']}>
@@ -53,7 +55,10 @@ export default function ServicesShowcase({
                       duration: prefersReducedMotion ? 0.12 : interactivePreset.durationSec,
                       ease: interactivePreset.ease,
                     }}
-                    style={{ display: 'inline-block' }}
+                    style={{
+                      display: 'inline-block',
+                      textAlign: centered ? undefined : 'left',
+                    }}
                   >
                     {service.label}
                   </motion.span>
