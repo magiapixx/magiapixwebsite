@@ -20,7 +20,7 @@ import Template2 from "./Template2"
 import { asyncRevealProps } from "./asyncReveal"
 import { useTextAnimation } from "./TextAnimationContext"
 import { getHeroMotionProps } from "./textAnimations"
-import { CASE_STUDIES, COMING_SOON_PROJECT_IMAGES } from "./data/siteData"
+import { CASE_STUDIES, COMING_SOON_PROJECT_IMAGES, VERITAS_PROJECT_IMAGE } from "./data/siteData"
 
 export default function Work({ slots = [] }: { slots?: string[] }) {
   const { heroPreset, replayVersion } = useTextAnimation()
@@ -134,19 +134,19 @@ export default function Work({ slots = [] }: { slots?: string[] }) {
                   </div>
                 </div>
                 <div className={styles["case-study-three"]} data-reveal-group="">
-                  <a className={`${styles["project-card-3"]} kudi-project-card`} href="./work/zanku">
+                  <a className={`${styles["project-card-3"]} kudi-project-card`} href="https://veritas.magiapix.com/">
                     <div className={`${styles["cover-image-window-3"]} ${styles["rv-2"]}`} data-reveal>
                       <div className={styles["div-52"]}>
                         <div className={styles["div-57"]}>
                           <div className={styles["div-58"]}>
-                            <img className={styles["img-8"]} src={slots[7] ?? "https://framerusercontent.com/images/JQAdNqgnteiL0ZsVQnkjvbxTLk.jpg?width=1800&height=1200"} alt="Zanku case study cover" />
+                            <img className={styles["img-8"]} src={VERITAS_PROJECT_IMAGE} alt="Veritas website preview" />
                           </div>
                         </div>
                       </div>
                     </div>
                     <div className={styles["project-details-3"]}>
                       <div className={styles["project-title-3"]} {...asyncRevealProps(0, { baseMs: 70 })}>
-                        <h2 className={styles["h3-3"]}>{slots[8] ?? "Zanku"}</h2>
+                        <h2 className={styles["h3-3"]}>{slots[8] ?? "Veritas"}</h2>
                       </div>
                       <div className={styles["service-details"]} {...asyncRevealProps(1, { baseMs: 70 })}>
                         <div className={styles["services-3"]}>

@@ -1,5 +1,7 @@
 import type { WorkSlug } from '../routes';
 
+export const VERITAS_PROJECT_IMAGE = '/assets/aistudio/veritas-website.jpg';
+
 export interface ServiceItem {
   id: string;
   label: string;
@@ -30,6 +32,7 @@ export interface CaseStudyData {
   nextSlug: WorkSlug;
   nextTitle: string;
   nextImage: string;
+  nextHref?: string;
 }
 
 export const HOME_PAGE_IMAGES = {
@@ -171,18 +174,17 @@ export const CASE_STUDIES: Record<WorkSlug, CaseStudyData> = {
       'https://framerusercontent.com/images/mXiGtQIBIW4TJ0Z6WkjdEq4Og.png?width=876&height=1200',
       'https://framerusercontent.com/images/jsbK3eyAUJrgMaJBoXFTRy5yFc.png?width=876&height=1200',
     ],
-    nextSlug: 'zanku',
-    nextTitle: 'Zanku',
-    nextImage:
-      'https://framerusercontent.com/images/JQAdNqgnteiL0ZsVQnkjvbxTLk.jpg?scale-down-to=1024&width=1800&height=1200',
+    nextSlug: 'veritas',
+    nextTitle: 'Veritas',
+    nextImage: VERITAS_PROJECT_IMAGE,
+    nextHref: 'https://veritas.magiapix.com/',
   },
-  zanku: {
-    slug: 'zanku',
-    title: 'Zanku',
+  veritas: {
+    slug: 'veritas',
+    title: 'Veritas',
     services: 'Identity, Packaging',
     year: '2025',
-    heroImage:
-      'https://framerusercontent.com/images/JQAdNqgnteiL0ZsVQnkjvbxTLk.jpg?width=1800&height=1200',
+    heroImage: VERITAS_PROJECT_IMAGE,
     problem:
       'A new food concept needed to earn immediate shelf recognition without losing its sense of place and craft.',
     solution:

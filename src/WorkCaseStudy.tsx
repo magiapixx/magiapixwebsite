@@ -223,7 +223,7 @@ export default function WorkCaseStudy({ slug }: { slug: WorkSlug }) {
                     <div className={styles['next-project-content']}>
                       <a
                         className={`${styles['next-project-link']} kudi-project-card`}
-                        href={`./${study.nextSlug}`}
+                        href={study.nextHref ?? `./${study.nextSlug}`}
                       >
                         <div className={styles['div-52']}>
                           <div

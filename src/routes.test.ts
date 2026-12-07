@@ -40,6 +40,8 @@ test('matchPageRoute resolves all application pages and case study slugs', () =>
   assert.deepEqual(matchPageRoute('/about'), { page: 'about' });
   assert.deepEqual(matchPageRoute('/contact'), { page: 'contact' });
   assert.deepEqual(matchPageRoute('/work/lukaku'), { page: 'work-case', slug: 'lukaku' });
+  assert.deepEqual(matchPageRoute('/work/veritas'), { page: 'work-case', slug: 'veritas' });
+  assert.deepEqual(matchPageRoute('/work/zanku'), { page: 'work-case', slug: 'veritas' });
   assert.deepEqual(matchPageRoute('/work/veloura'), { page: 'work-case', slug: 'veloura' });
   assert.deepEqual(matchPageRoute('/work/unknown'), { page: 'work' });
 });
@@ -56,4 +58,5 @@ test('portfolio data sets have complete case studies, services, and testimonials
     assert.ok(study.nextSlug in CASE_STUDIES);
   }
   assert.equal(CASE_STUDIES.kikiski.galleryImages.length, 4);
+  assert.equal(CASE_STUDIES.makanaki.nextHref, 'https://veritas.magiapix.com/');
 });

@@ -1,4 +1,4 @@
-export type WorkSlug = 'lukaku' | 'makanaki' | 'zanku' | 'kikiski' | 'veloura';
+export type WorkSlug = 'lukaku' | 'makanaki' | 'veritas' | 'kikiski' | 'veloura';
 
 export type PageRoute =
   | { page: 'home' }
@@ -8,7 +8,7 @@ export type PageRoute =
   | { page: 'contact' };
 
 const TOP_LEVEL_SEGMENTS = new Set(['work', 'about', 'contact']);
-const KNOWN_WORK_SLUGS = new Set<string>(['lukaku', 'makanaki', 'zanku', 'kikiski', 'veloura']);
+const KNOWN_WORK_SLUGS = new Set<string>(['lukaku', 'makanaki', 'veritas', 'kikiski', 'veloura']);
 
 export function normalizePathname(pathname: string): string {
   const clean = pathname.split(/[?#]/)[0] || '/';
@@ -76,6 +76,9 @@ export function matchPageRoute(pathname: string): PageRoute {
     const slug = normalized.slice('/work/'.length);
     if (slug === 'yakubu') {
       return { page: 'work-case', slug: 'veloura' };
+    }
+    if (slug === 'zanku') {
+      return { page: 'work-case', slug: 'veritas' };
     }
     if (KNOWN_WORK_SLUGS.has(slug)) {
       return { page: 'work-case', slug: slug as WorkSlug };
