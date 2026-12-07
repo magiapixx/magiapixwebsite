@@ -151,7 +151,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-bio {
-  padding: 110px 40px;
+  padding: var(--section-gap) 40px var(--section-gap-half);
   display: grid;
   grid-template-columns: minmax(200px, 1fr) minmax(0, 2fr);
   gap: 48px;
@@ -159,7 +159,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-block {
-  padding: 40px 40px 100px;
+  padding: var(--section-gap-half) 40px;
 }
 
 .kudi-about-industries {
@@ -170,7 +170,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-quote-grid {
-  padding: 40px 40px 110px;
+  padding: var(--section-gap-half) 40px;
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
   gap: 64px;
@@ -178,7 +178,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-clients-block {
-  padding: 40px 40px 120px;
+  padding: var(--section-gap-half) 40px;
 }
 
 .kudi-about-grid-3 {
@@ -189,7 +189,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-stats {
-  padding: 110px 40px;
+  padding: var(--section-gap-half) 40px;
 }
 
 .kudi-about-stats-grid {
@@ -199,7 +199,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-about-process {
-  padding: 20px 40px 120px;
+  padding: var(--section-gap-half) 40px;
   scroll-margin-top: 84px;
 }
 
@@ -211,7 +211,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-contact-header {
-  padding: 132px 40px 48px;
+  padding: 132px 40px var(--section-gap);
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
@@ -227,7 +227,7 @@ html { scroll-behavior: auto; }
 }
 
 .kudi-contact-grid {
-  padding: 96px 40px 120px;
+  padding: var(--section-gap) 40px var(--section-gap-half);
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 64px;
@@ -262,31 +262,37 @@ html { scroll-behavior: auto; }
     padding-right: 20px;
   }
 
-  .kudi-about-bio,
+  .kudi-about-bio {
+    padding-top: var(--section-gap);
+    padding-bottom: var(--section-gap-half);
+  }
+
   .kudi-about-stats {
-    padding-top: 64px;
-    padding-bottom: 64px;
+    padding-top: var(--section-gap-half);
+    padding-bottom: var(--section-gap-half);
   }
 
   .kudi-about-block,
   .kudi-about-quote-grid,
   .kudi-about-clients-block,
   .kudi-about-process {
-    padding-bottom: 64px;
+    padding-bottom: var(--section-gap-half);
   }
 
   .kudi-contact-header {
     padding-top: 104px;
-    padding-bottom: 32px;
+    padding-bottom: var(--section-gap);
   }
 
   .kudi-contact-grid {
-    padding-top: 56px;
-    padding-bottom: 72px;
+    padding-top: var(--section-gap);
+    padding-bottom: var(--section-gap-half);
   }
 }
 
 :root {
+  --section-gap: clamp(128px, 14.13vw, 260px);
+  --section-gap-half: clamp(64px, 7.065vw, 130px);
   --text-reveal-duration: 1150ms;
   --text-reveal-ease: cubic-bezier(0.44, 0, 0.15, 1);
   --text-reveal-y: 42px;
@@ -331,57 +337,6 @@ html { scroll-behavior: auto; }
   transform: translate3d(0, 0, 0);
 }
 
-.kudi-line-top,
-.kudi-line-bottom {
-  position: relative;
-}
-
-.kudi-line-top::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background-color: var(--line-color, rgba(0, 0, 0, 0.15));
-  transform-origin: left center;
-  transform: scaleX(1);
-  transition: transform var(--text-reveal-duration, 1150ms) var(--text-reveal-ease, cubic-bezier(0.44, 0, 0.15, 1)) calc(var(--line-delay, 0ms) * var(--text-reveal-delay-scale, 1.2));
-  will-change: transform;
-  pointer-events: none;
-}
-
-.kudi-line-top[data-line-reveal]:not([data-in])::before {
-  transform: scaleX(0);
-}
-
-.kudi-line-top[data-line-reveal][data-in]::before {
-  transform: scaleX(1);
-}
-
-.kudi-line-bottom::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background-color: var(--line-color, rgba(0, 0, 0, 0.12));
-  transform-origin: left center;
-  transform: scaleX(1);
-  transition: transform var(--text-reveal-duration, 1150ms) var(--text-reveal-ease, cubic-bezier(0.44, 0, 0.15, 1)) calc(var(--line-delay, 0ms) * var(--text-reveal-delay-scale, 1.2));
-  will-change: transform;
-  pointer-events: none;
-}
-
-.kudi-line-bottom[data-line-reveal]:not([data-in])::after {
-  transform: scaleX(0);
-}
-
-.kudi-line-bottom[data-line-reveal][data-in]::after {
-  transform: scaleX(1);
-}
-
 @media (prefers-reduced-motion: reduce) {
   [data-async-reveal],
   [data-async-reveal]:not([data-in]),
@@ -392,10 +347,5 @@ html { scroll-behavior: auto; }
     transition: none;
   }
 
-  .kudi-line-top[data-line-reveal]::before,
-  .kudi-line-bottom[data-line-reveal]::after {
-    transform: scaleX(1);
-    transition: none;
-  }
 }
 
